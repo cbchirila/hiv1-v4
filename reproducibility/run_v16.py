@@ -150,6 +150,13 @@ def plan(root, backend='cpu', first='0.0', through='7', python=None):
     return commands
 
 
+def verify_source_checkout(root):
+    # Load only the read-only packaging verifier, never scientific step modules.
+    import runpy
+    verifier = Path(__file__).with_name('verify_source_integrity.py')
+    return runpy.run_path(str(verifier))['verify_sources'](root)
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--backend', choices=['cpu', 'gpu'], default='cpu')
@@ -162,6 +169,8 @@ def main(argv=None):
     mode.add_argument('--prepare-only', action='store_true', help='Verify and extract reference data; no analyses')
     args = parser.parse_args(argv)
     if args.verify_only:
+        count = verify_source_checkout(ROOT)
+        print(f"Verified v16 source integrity: {count} protected files.")
         _, manifest, _ = verify_snapshot(ROOT)
         print(f"Verified v16 snapshot: {len(manifest['files'])} files. No analyses executed.")
         return 0
@@ -174,6 +183,7 @@ def main(argv=None):
             print(f'[PLAN] Step {step}: {shlex.join(command)}')
         print('No files extracted and no commands executed.')
         return 0
+    verify_source_checkout(ROOT)
     prepare_snapshot(ROOT)
     for step, command in commands:
         print(f'[RUN] Step {step}', flush=True)

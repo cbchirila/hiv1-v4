@@ -1,0 +1,16 @@
+# Preserve bytes used by scientific source and completion/checkpoint signatures.
+*.py -text
+*.smi -text
+CM_AIM.txt -text
+requirements*.txt -text
+checkpoint_source_compatibility.json -text
+# Shell scripts must remain usable on their target operating systems.
+*.sh text eol=lf
+*.bat text eol=crlf
+*.md text eol=lf
+snapshots/*.zip binary
+
+# Preserve publication controls and source-verification records consistently.
+.gitattributes text eol=lf
+.gitignore text eol=lf
+reproducibility/source_integrity_v16.json -text

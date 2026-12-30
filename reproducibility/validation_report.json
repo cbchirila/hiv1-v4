@@ -23,5 +23,29 @@
     "RDKit": "2025.03.3"
   },
   "scientific_analyses_rerun": false,
-  "original_root_analysis_sources_modified": false
+  "original_root_analysis_sources_modified": false,
+  "publication_integrity_correction": {
+    "required_dotfiles": [
+      ".gitattributes",
+      ".gitignore"
+    ],
+    "protected_files_verified": 38,
+    "source_integrity_fixture_tests_passed": 9,
+    "existing_bundle_fixture_tests_passed": 9,
+    "historical_profiles_verified": 4,
+    "git_clone_core_autocrlf_settings_verified": [
+      "false",
+      "true",
+      "input"
+    ],
+    "git_source_archive_preserves_protected_bytes": true,
+    "full_run_checks_sources_before_extraction_or_analysis": true,
+    "root_analysis_sources_changed": false,
+    "original_inputs_changed": false,
+    "snapshot_changed": false,
+    "saved_progress_modified": false,
+    "scientific_analyses_rerun": false,
+    "public_repository_updated_by_this_local_correction": false,
+    "publication_note": "Copy the complete approved bundle, including dotfiles, to a Git working copy without text conversion. SVN commit alone does not update GitHub. Verify a fresh clone after publishing."
+  }
 }

@@ -1,0 +1,18 @@
+# Keep the frozen compressed snapshot and its manifests tracked.
+# Exclude generated working data, environments and bulk downloads.
+/env4/
+/logs/
+/results - step*/
+/results_step*/
+/snapshots/ICHT_v16/
+/reproduced_v16*/
+/*.parquet
+/*.h5
+/*.part
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Local Subversion administration is not publication material.
+.svn/

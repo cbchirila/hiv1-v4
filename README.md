@@ -35,6 +35,29 @@ Additional materials:
 
 The archive was assembled from the author-supplied `Supporting_Data_and_Code_v16.zip`, the original ICHT Step 5.4 provenance tables, and the original patent-reference retry records. Existing scientific data members are copied byte-for-byte, not recalculated or reformatted. The full SureChEMBL library, full raw ChEMBL API responses and full intermediate fingerprint caches are not redistributed here.
 
+### Preserve source bytes when publishing or transferring
+
+Before a new run or after obtaining a GitHub clone, verify the approved v16 source/input files using standard Python; no scientific dependencies are needed:
+
+```bash
+python reproducibility/verify_source_integrity.py
+```
+
+This read-only check verifies the 27 root scripts against the existing checkpoint registry, the original inputs, dependency locks and publication controls. A full `run_v16.py` invocation and its `--verify-only` mode perform this check automatically. A mismatch stops before extraction or analysis; results, logs, receipts and checkpoints are preserved. `--prepare-only` remains a snapshot-extraction operation, and `--dry-run` prints commands without launching analyses.
+
+Keep **`.gitattributes` and `.gitignore`** with the files. Publish from a Git working copy using a Git client, copying the approved files including both dotfiles without text conversion. The GitHub browser upload/editor can normalize line endings before Git receives the files; `.gitattributes` cannot repair bytes already changed that way. Do not repair a mismatch by editing checkpoint signatures or by regenerating `source_integrity_v16.json` to match unverified files. Preserve the root scientific scripts and original inputs byte-for-byte; place additional utilities under `reproducibility/`.
+
+After copying the complete approved bundle into the intended Git working copy, review and stage it with:
+
+```bash
+python reproducibility/verify_source_integrity.py
+git add -- .gitattributes .gitignore
+git -c core.autocrlf=false add -A
+git diff --cached --stat
+```
+
+Review staged changes before committing and pushing. SVN commits and GitHub publication are separate actions. After publication, check a fresh Git clone with `verify_source_integrity.py` and `run_v16.py --verify-only` before using existing progress. A format mismatch never authorizes recalculation or deletion of saved results.
+
 ## 2. Install the analysis environment
 
 Python **3.11** is required. Install Python and its virtual-environment support before using the setup script. Use the supplied lock for the operating system; do not copy a Windows `env4` to Linux.

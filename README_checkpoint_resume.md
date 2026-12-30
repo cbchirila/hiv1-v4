@@ -23,3 +23,7 @@ Keep `checkpoint_source_compatibility.json` next to the root scripts. It contain
 Step 3 preserves incompatible checkpoints and grid results. Steps 6.2/6.2g select the compatible fingerprint cache with the most committed rows and keep other cache folders. CPU and GPU outputs remain separate.
 
 For a complete working-run transfer, keep the full result trees, numerical filename indexes, manifests, shards, checkpoints, logs and receipts. The selected reference exports in `snapshots/ICHT_v16/` are not a substitute for these full resumable trees. Path, machine or software-environment changes can require a separate compatibility assessment.
+
+## Source bytes and publication checks
+
+Run `python reproducibility/verify_source_integrity.py` before using a transferred or freshly cloned copy with existing progress. Keep `.gitattributes` and `.gitignore` in the published repository. The verifier is read-only and the manuscript driver checks it before starting analyses. It rejects line-ending conversion as well as substantive source/input changes, preserving the existing strict checkpoint policy. The 27 root Python scripts and their historical compatibility records have not been rewritten. See README.md for publication through a Git client and verification of a fresh clone. Never delete or overwrite results to resolve a source-integrity error.
