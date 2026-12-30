@@ -1,0 +1,675 @@
+{
+  "snapshot_version": "v16",
+  "created": "2026-12-30",
+  "archive": "ICHT_v16_snapshot.zip",
+  "archive_bytes": 42410524,
+  "archive_sha256": "eef3337d3edfddfeebe26f2c00d783069d04ed854b500a46498ed60846a65712",
+  "description": "Frozen author data and reference outputs for manuscript v16; no method or values changed.",
+  "source_materials": [
+    "Supporting_Data_and_Code_v16.zip supplied with manuscript v16",
+    "ICHT Step 5.4 dataset/provenance CSV files",
+    "ICHT patent-reference retry/exclusion records",
+    "ICHT Step 2 RSSDS tables used for the v16 Figure S2 reconstruction"
+  ],
+  "reference_summary": {
+    "study_version": "v16",
+    "step1_total": 11722,
+    "step1_collection_counts": {
+      "Literature": 123,
+      "Approved": 32,
+      "ChEMBL": 7521,
+      "DrugCentral": 4046
+    },
+    "literature_method_counts": {
+      "CM": 76,
+      "AIM": 47
+    },
+    "external_total": 29267,
+    "external_target_counts": {
+      "HCV_NS3_NS4A": 422,
+      "Influenza_A_NA": 1199,
+      "SARS_CoV2_Mpro": 2203,
+      "Human_HMGCR": 228,
+      "Human_DPP4": 3879,
+      "Human_ACE": 599,
+      "Human_MAPK14": 4733,
+      "Human_JAK1": 7911,
+      "MTB_InhA": 341,
+      "Human_CA2": 7710,
+      "MTB_CA2": 42
+    },
+    "primary_seed": 42,
+    "repeated_seeds": [
+      42,
+      123,
+      456
+    ],
+    "patent_reference_unique": 28536765,
+    "patent_reference_input_rows": 31602833,
+    "patent_reference_unresolved_rows": 7,
+    "surechembl_release": "2026-10-06",
+    "note": "Counts summarize the saved author data. No molecular standardization, model fitting or score calculation was rerun."
+  },
+  "files": [
+    {
+      "path": "SNAPSHOT_README.md",
+      "bytes": 950,
+      "sha256": "a71b12f871a61bb95778446d83a15a14c367ef90751c5e61d7b0438eadd79401"
+    },
+    {
+      "path": "data/results - step1/01 - dataset/ro5_physicochemical_descriptors.csv",
+      "bytes": 2887692,
+      "sha256": "2b4b5837b1beb01ec82a348350142b44d2ed771c830a171fd19aee76acd05cc7"
+    },
+    {
+      "path": "data/results - step1/04 - statistical analysis/stats_cm_vs_aim_ro5_classes.csv",
+      "bytes": 801,
+      "sha256": "b531d30a51b74682d83dd456103d1318f2ceb3a7184cf7d6a659fb9bcc317fca"
+    },
+    {
+      "path": "data/results - step1/04 - statistical analysis/stats_descriptors.csv",
+      "bytes": 3072,
+      "sha256": "503f2f224445de5defeb10e56bc848f8621e4ec0ee2f83f5b52d38c54660e003"
+    },
+    {
+      "path": "data/results - step1/04 - statistical analysis/stats_kruskal_wallis.csv",
+      "bytes": 733,
+      "sha256": "ab277d701995ca0a43e9741acb66878e7426b24d5a11d4fc40255d56ebaa11fc"
+    },
+    {
+      "path": "data/results - step2/01 - scaffold analysis/figure2_scaffold_membership.csv",
+      "bytes": 5899,
+      "sha256": "57486d67bfeab530a078594498cd7bd9aa4c397c6c73b36b922bcfe3edfacafd"
+    },
+    {
+      "path": "data/results - step2/01 - scaffold analysis/mcs_topn_sensitivity.csv",
+      "bytes": 4853,
+      "sha256": "e95a2dd1817b38b4b66ba4ff8ca3902102783ff3958a144c3eae68a5a6ea85f1"
+    },
+    {
+      "path": "data/results - step2/01 - scaffold analysis/rare_scaffold_enrichment.csv",
+      "bytes": 4813,
+      "sha256": "7debbc47e5c3faf76e5def986a448a5bd6d29d83797fc14195beb958238212bf"
+    },
+    {
+      "path": "data/results - step2/01 - scaffold analysis/rarefaction_percentiles.csv",
+      "bytes": 557,
+      "sha256": "586b7314fa57c665cb8a00d15954ba8fe7f29a5272d3d1fb1e3575a1f264da95"
+    },
+    {
+      "path": "data/results - step2/01 - scaffold analysis/rssds_AIM.csv",
+      "bytes": 5232,
+      "sha256": "127a9c84382d0691475fca082071e27d81b32ccd1b95bfb7fd237a90b06c8c83"
+    },
+    {
+      "path": "data/results - step2/01 - scaffold analysis/rssds_CM.csv",
+      "bytes": 6446,
+      "sha256": "d9c63a9560b84f6ae66246ad534c0b344d7eca70752efdacd2af4d44716d05dc"
+    },
+    {
+      "path": "data/results - step2/01 - scaffold analysis/scaffold_diversity_stats.csv",
+      "bytes": 359,
+      "sha256": "1a5b254a2be49f66b9619e2209f93ee06c13e3ebf1d04db54c80a894aceef90b"
+    },
+    {
+      "path": "data/results - step2/02 - novelty/03 - rare scaffolds/rssds_AIM.csv",
+      "bytes": 5232,
+      "sha256": "127a9c84382d0691475fca082071e27d81b32ccd1b95bfb7fd237a90b06c8c83"
+    },
+    {
+      "path": "data/results - step2/02 - novelty/03 - rare scaffolds/rssds_CM.csv",
+      "bytes": 6446,
+      "sha256": "d9c63a9560b84f6ae66246ad534c0b344d7eca70752efdacd2af4d44716d05dc"
+    },
+    {
+      "path": "data/results - step3/03 - distance correlations/kendall_tau_summary.csv",
+      "bytes": 349,
+      "sha256": "babe5460cf4126730edc27bc973d8f02a125648eeefe5fc38ce994f675fee128"
+    },
+    {
+      "path": "data/results - step3/04 - preprocessing/protocols_summary.csv",
+      "bytes": 24128,
+      "sha256": "fa99c38412df67ea343c580f0d1db14424d53f9a3ed21a1be29098468d1bf478"
+    },
+    {
+      "path": "data/results - step3/06 - dimensionality reduction/ecfp4/norm/coordinates.csv",
+      "bytes": 2304202,
+      "sha256": "ac2c78ff5ba7e0f61f3df83ea0be5a3d4d024202bf8d3ee8ac5dc784cb13c0a6"
+    },
+    {
+      "path": "data/results - step3/06 - dimensionality reduction/maccs/norm/coordinates.csv",
+      "bytes": 2311079,
+      "sha256": "127cd25d791e9354a52934cf5d50c4d1a175c09e8df879a9ff55a18472408aad"
+    },
+    {
+      "path": "data/results - step3/06 - dimensionality reduction/morgan_count/norm/coordinates.csv",
+      "bytes": 2304150,
+      "sha256": "8950a19d1e3d5dbdf463e7ed8ca56c854a9758a8421ecd963fee0372f954294b"
+    },
+    {
+      "path": "data/results - step3/06 - dimensionality reduction/rdkit_fp/norm/coordinates.csv",
+      "bytes": 2311363,
+      "sha256": "29bad0958660640934313e495e99ddf18cc778dfa327a330cf4a69fd247cc3f3"
+    },
+    {
+      "path": "data/results - step3/07 - benchmark/benchmark_runs_all.csv",
+      "bytes": 63085,
+      "sha256": "3b7b4c1d5286725e4b701255daf15344d348ca2b5f120d63628ddbb8f1ef94ab"
+    },
+    {
+      "path": "data/results - step3/07 - benchmark/benchmark_summary_mean_sd.csv",
+      "bytes": 37054,
+      "sha256": "a317d7eb9c0ba1ac8c1dbf6d3a46fb6b9daf2476846c76d5075417a446fa9e67"
+    },
+    {
+      "path": "data/results - step3/08 - statistical analysis/group_pnn_summary_all.csv",
+      "bytes": 16316,
+      "sha256": "247c45f34b43a9a828a124ff87f5968f5ad4b3d715856c43caecd4cb86c31ac0"
+    },
+    {
+      "path": "data/results - step3/10 - execution/checkpoints/ecfp4/protocols_checkpoint.pkl",
+      "bytes": 2072257,
+      "sha256": "88aab28a476eb23c4b513158014de52d11f3ab9f4bc4c84383efbc60ed1d6189"
+    },
+    {
+      "path": "data/results - step3/10 - execution/checkpoints/maccs/protocols_checkpoint.pkl",
+      "bytes": 2072542,
+      "sha256": "bd2ec75efe3ba4727872100502c03c7bc92a459ebeb956871fe46016846cd40d"
+    },
+    {
+      "path": "data/results - step3/10 - execution/checkpoints/morgan_count/protocols_checkpoint.pkl",
+      "bytes": 2072718,
+      "sha256": "63b4fc29791ff28ccd5583ce8128417ec44eb471980938369f75a2ddcd43c1bd"
+    },
+    {
+      "path": "data/results - step3/10 - execution/checkpoints/rdkit_fp/protocols_checkpoint.pkl",
+      "bytes": 2072578,
+      "sha256": "9b948c46c27947d3c80f8d73bd3735ff1dda57d39948e58da52fafd04b56d8bf"
+    },
+    {
+      "path": "data/results - step3/10 - execution/run_config.json",
+      "bytes": 1755,
+      "sha256": "739cb994c3def105b6aec5d7118c487c5c5483050ff97cbb3ee94283c3992d15"
+    },
+    {
+      "path": "data/results - step4/02 - fingerprints/ECFP4/02 - local projections/pac_random_baseline_sensitivity.csv",
+      "bytes": 27999,
+      "sha256": "caad288595f95f63bdabf628922cf3d3a6e95815c8ee2f8b42d2da899a0b7592"
+    },
+    {
+      "path": "data/results - step4/02 - fingerprints/ECFP4/04 - validation/order_stability.csv",
+      "bytes": 235,
+      "sha256": "551fa80eac6dbffc6b2f4811b2da4d93139b79b9ef27f3e5f19b02fb8c7938f7"
+    },
+    {
+      "path": "data/results - step4/02 - fingerprints/ECFP4/04 - validation/partition_agreement.csv",
+      "bytes": 151,
+      "sha256": "de11fd155a971d0f115ee9c5146cbfc980bc3d37ca375378e5360386fd90fee7"
+    },
+    {
+      "path": "data/results - step4/02 - fingerprints/ECFP4/04 - validation/partition_threshold_audit.csv",
+      "bytes": 373,
+      "sha256": "cfcde884f2a0c417848da5daea1c302cbc097c757431c4653048c6222cceb0a1"
+    },
+    {
+      "path": "data/results - step4/02 - fingerprints/ECFP4/05 - execution/run_parameters.json",
+      "bytes": 1313,
+      "sha256": "c687534f7edd47ba6e152c0db539a3c474fe8331854ec392b96c5751ecf0a85c"
+    },
+    {
+      "path": "data/results - step4/02 - fingerprints/MACCS/02 - local projections/pac_random_baseline_sensitivity.csv",
+      "bytes": 28520,
+      "sha256": "42f684b7265a1d0350d3144a28c8a96456cc768947f77b4c259e5d877bc54ff1"
+    },
+    {
+      "path": "data/results - step4/02 - fingerprints/MACCS/04 - validation/partition_agreement.csv",
+      "bytes": 152,
+      "sha256": "b35696a678a096b65792990c10ab42e2a345049d938fc8aa8d4cae8323977fd9"
+    },
+    {
+      "path": "data/results - step4/02 - fingerprints/MACCS/04 - validation/partition_threshold_audit.csv",
+      "bytes": 361,
+      "sha256": "d381b3b59e98128b6ccda606f51cea29a7821b7d3ae46c9e1046e1740ccdbec4"
+    },
+    {
+      "path": "data/results - step4/02 - fingerprints/MACCS/05 - execution/run_parameters.json",
+      "bytes": 1311,
+      "sha256": "2334301130ae168fc5a4aba0bdb86e2f1c13577250656a9cafa559424d234b67"
+    },
+    {
+      "path": "data/results - step4/02 - fingerprints/Morgan_count/02 - local projections/pac_random_baseline_sensitivity.csv",
+      "bytes": 29428,
+      "sha256": "a76014c2cf85530774fd8c703d624cbae2491c9e243d59a23dd25e5f5ea9b96a"
+    },
+    {
+      "path": "data/results - step4/02 - fingerprints/Morgan_count/04 - validation/partition_agreement.csv",
+      "bytes": 151,
+      "sha256": "9d08e5fd99a09282bc31b7f2e1ea76e12f3ceadd0e5cdefbb1a82befb9e82bd4"
+    },
+    {
+      "path": "data/results - step4/02 - fingerprints/Morgan_count/04 - validation/partition_threshold_audit.csv",
+      "bytes": 395,
+      "sha256": "bbae8095aa702175c31306d2f96a0ff4dd5666a32a77ad9902d25e85467a5dc4"
+    },
+    {
+      "path": "data/results - step4/02 - fingerprints/Morgan_count/05 - execution/run_parameters.json",
+      "bytes": 1318,
+      "sha256": "839710e4116c693fbf9b20ac4233b9a4efbf46242867459aa99b79d05db01488"
+    },
+    {
+      "path": "data/results - step4/02 - fingerprints/RDKit-FP/02 - local projections/pac_random_baseline_sensitivity.csv",
+      "bytes": 28888,
+      "sha256": "07f5e448a57cc5511c259734092d241562f6639db83d9edd8d5bedc8e354a54a"
+    },
+    {
+      "path": "data/results - step4/02 - fingerprints/RDKit-FP/04 - validation/partition_agreement.csv",
+      "bytes": 152,
+      "sha256": "7ac2f944e010c3c4b75f9ecae0fa5da9c6e4d113c0e26cca8ec7509b87ee6495"
+    },
+    {
+      "path": "data/results - step4/02 - fingerprints/RDKit-FP/04 - validation/partition_threshold_audit.csv",
+      "bytes": 424,
+      "sha256": "59b47d3f69835f2256cb8d2837119e1f550dfe8cb425a8d8b1b3e6c4977de69c"
+    },
+    {
+      "path": "data/results - step4/02 - fingerprints/RDKit-FP/05 - execution/run_parameters.json",
+      "bytes": 1316,
+      "sha256": "0daa842caf48b707271fc656ff9c3e2585fac6cd43e1798603acd80f12a5ab37"
+    },
+    {
+      "path": "data/results - step4/03 - cross fingerprint/cross_fingerprint_cluster_summary.csv",
+      "bytes": 652,
+      "sha256": "b0b38f3ca7d39e231351c58983dae3934e982777436ea8119659734ee4d18f6e"
+    },
+    {
+      "path": "data/results - step4/03 - cross fingerprint/cross_fingerprint_group_occupancy.csv",
+      "bytes": 2445,
+      "sha256": "a43aeddf6ae8e771c6d0f3c15722f526fe4a95ac376136cb09ceef31fadd986f"
+    },
+    {
+      "path": "data/results - step4/03 - cross fingerprint/cross_fingerprint_pac_matched.csv",
+      "bytes": 16687,
+      "sha256": "fe91984b4ad26886cb65a9c462b96386f691e47968d41c4c51a5f726ec441487"
+    },
+    {
+      "path": "data/results - step4/03 - cross fingerprint/cross_fingerprint_partition_agreement.csv",
+      "bytes": 1796,
+      "sha256": "0d722a6880d521e78916c56772f355a21b7770a37d2d2adfbf94685874791ef5"
+    },
+    {
+      "path": "data/results - step5.0/01 - pairwise novelty/pairwise_novelty_summary.csv",
+      "bytes": 1881,
+      "sha256": "bd762f9e097f1ac6bff50e03a8eb107bbb7d1440215fa5550504dc0f7a8aba63"
+    },
+    {
+      "path": "data/results - step5.0/01 - pairwise novelty/scores_Literature_vs_Approved.csv",
+      "bytes": 30766,
+      "sha256": "f9ad7890a8c09306961b448a136795ca27226e8c621be69ca25a520331d22781"
+    },
+    {
+      "path": "data/results - step5.0/01 - pairwise novelty/scores_Literature_vs_ChEMBL.csv",
+      "bytes": 30338,
+      "sha256": "9c238ecb28b681298d6158163d08ee9d772908d1ceb723b95c7699616ae24abc"
+    },
+    {
+      "path": "data/results - step5.0/01 - pairwise novelty/scores_Literature_vs_DrugCentral.csv",
+      "bytes": 31141,
+      "sha256": "32397e1496626c0ab7cf0eef09146451f053437c4a739cfb332fd6492f34b5b2"
+    },
+    {
+      "path": "data/results - step5.0/02 - DCNS/dcns_pairwise_tests.csv",
+      "bytes": 1073,
+      "sha256": "30268224b19c6c31c0e83976666eeb92cf0f3941f9edf72fa29d74c40b21fc5a"
+    },
+    {
+      "path": "data/results - step5.0/02 - DCNS/dcns_scores_all_groups.csv",
+      "bytes": 3147949,
+      "sha256": "dfc156c3ad8e569c98a8f492a4dce932617be9eac0cc7d23f12920fa15959f86"
+    },
+    {
+      "path": "data/results - step5.0/06 - DCMN/dcmn_pairwise_tests.csv",
+      "bytes": 1096,
+      "sha256": "ba41487ff1a570779ea2595ca2172264493b163f46d8c9aa9aafc9c02547aa8d"
+    },
+    {
+      "path": "data/results - step5.0/06 - DCMN/dcmn_scores_all_groups.csv",
+      "bytes": 3017558,
+      "sha256": "9e8b2046e9a9ef47d58e23650b05dab937b10c548604f52e80b94be734e01a15"
+    },
+    {
+      "path": "data/results - step5.0/07 - calibration/ablation_sensitivity.csv",
+      "bytes": 699,
+      "sha256": "b2727d1cc865e96c36c787666b859fd5116b2675170083c88af8395c3f0bce6d"
+    },
+    {
+      "path": "data/results - step5.0/07 - calibration/dcns_reference_calibrated.csv",
+      "bytes": 323439,
+      "sha256": "b31df6d4c8eeba20ec4225f7764819dc4f8764b2756c38551ce9b48b65b6728f"
+    },
+    {
+      "path": "data/results - step5.0/07 - calibration/noutate_component_contributions.csv",
+      "bytes": 427,
+      "sha256": "a14688ae704cab12bc1082d56fa80844a62224c786c36c33ac72f2335fd4fe39"
+    },
+    {
+      "path": "data/results - step5.0/07 - calibration/noutate_component_reference_correlations.csv",
+      "bytes": 239,
+      "sha256": "e9557040bd62d0968b8dcc41186caa02dcf335b86afd494932970324bf1fab4f"
+    },
+    {
+      "path": "data/results - step5.0/07 - calibration/noutate_formula_weights.csv",
+      "bytes": 296,
+      "sha256": "a7143ddd23f677b327fd963eb1c9eb82af4fba4af6bc0c8cdcaa03ca37e229d4"
+    },
+    {
+      "path": "data/results - step5.0/07 - calibration/noutate_formulas_effects_bootstrap_permutation.csv",
+      "bytes": 1057,
+      "sha256": "dc66451f92af11fea1fbf9d12cacc9cd6899013faead15b2a3e2365d05d696b7"
+    },
+    {
+      "path": "data/results - step5.0/07 - calibration/noutate_weight_simplex_sensitivity.csv",
+      "bytes": 4816,
+      "sha256": "59fab081d498854f949f690a4d9e7f3f19b791115d12725fdf7424c24bd7fe21"
+    },
+    {
+      "path": "data/results - step5.0/08 - novelty extensions/01_formulas_pairwise_agreement.csv",
+      "bytes": 3159,
+      "sha256": "5deb842e2c7a46d26aac868d4d43e332dbe4ada70c6778684b28af863272614c"
+    },
+    {
+      "path": "data/results - step5.0/08 - novelty extensions/02_cross_fingerprint_AIM_CM_effects.csv",
+      "bytes": 3750,
+      "sha256": "b12d5209f8c1b0d90ecf2c1e4ffd43dcbf949479d5780b3089ea81fc53572e65"
+    },
+    {
+      "path": "data/results - step5.0/08 - novelty extensions/02_cross_fingerprint_robustness.csv",
+      "bytes": 1736,
+      "sha256": "ba6c334b9348c85e28d83978d96ad14f984b3019aa10853e155e3ee1b4ff33e3"
+    },
+    {
+      "path": "data/results - step5.0/08 - novelty extensions/03_reference_size_learning_curves.csv",
+      "bytes": 20659,
+      "sha256": "e77da77f244932f8fd6f406b3ff223dcd25667aba3ebb7f3056902162558977d"
+    },
+    {
+      "path": "data/results - step5.0/08 - novelty extensions/04_scaffold_conditional_AIM_CM.csv",
+      "bytes": 1185,
+      "sha256": "a0cf307860caf93cae7b75837a4a98d272322449a983210f1cc114816bd1a6a5"
+    },
+    {
+      "path": "data/results - step5.0/09 - novelty diagnostics/benchmark_paired_difference.json",
+      "bytes": 279,
+      "sha256": "dc2b689b1271bbb4d832765f97c29cffc82d19699520479a0526bedb2c929270"
+    },
+    {
+      "path": "data/results - step5.0/09 - novelty diagnostics/controlled_holdout_auc_bootstrap_summary.csv",
+      "bytes": 339,
+      "sha256": "a36053b06e0ebfec9d9c7b93b3595f458db0010b7db38c1a7104900a62fb1bb8"
+    },
+    {
+      "path": "data/results - step5.0/09 - novelty diagnostics/diagnostics_manifest.json",
+      "bytes": 411,
+      "sha256": "a0be33a92333b16883cab392edeeb7271866f7f558794619a0910b233a038a83"
+    },
+    {
+      "path": "data/results - step5.0/09 - novelty diagnostics/incremental_ood_concordance.csv",
+      "bytes": 412,
+      "sha256": "0b6430b369bd5486b451fddf244f0c0606f91bbf280f38261ea113898cda529c"
+    },
+    {
+      "path": "data/results - step5.0/09 - novelty diagnostics/incremental_partial_rank.json",
+      "bytes": 196,
+      "sha256": "8a6bcae4c84796eb5f401c1aa7b4de35ffeeb17b082bf01987e0047732b4971d"
+    },
+    {
+      "path": "data/results - step5.0/09 - novelty diagnostics/k_sensitivity.csv",
+      "bytes": 582,
+      "sha256": "c778769bc95a2f938300ea92c59bc2f78d167f84f2d0d85692b8ecc4f96484ae"
+    },
+    {
+      "path": "data/results - step5.0/09 - novelty diagnostics/ood_discordance_molecules.csv",
+      "bytes": 25373,
+      "sha256": "8ad2ab17924df37b2a2c7009fe9b0b3b957e38a005a772654cffd07f1232fbd0"
+    },
+    {
+      "path": "data/results - step5.0/09 - novelty diagnostics/reference_resampling.csv",
+      "bytes": 2710,
+      "sha256": "70529e241b756c25a5be1674f50c30996e3e8e1375f1705c87b17fe656ca8c83"
+    },
+    {
+      "path": "data/results - step5.0/10 - execution/run_manifest.json",
+      "bytes": 2387,
+      "sha256": "93a92ac5c8a23801efdda6f2049b9b8bd26fddf134ec4a24524cf3802dc2c404"
+    },
+    {
+      "path": "data/results - step5.2/03 - summary/local_excluding_nearest_summary.csv",
+      "bytes": 465,
+      "sha256": "6f7a38b259c16095da5757072c6671cf66fc5c13bc7d004a6910db744b0e82e5"
+    },
+    {
+      "path": "data/results - step5.3/01 - anchor stability/R23_anchor_sensitivity.csv",
+      "bytes": 11693,
+      "sha256": "adcc2e6ce4772cdfb12589dfb92a7ea57bb460d5a02829cf3d1e90fdfd8d222f"
+    },
+    {
+      "path": "data/results - step5.3/02 - reference weights/R26_reference_weights.csv",
+      "bytes": 10561,
+      "sha256": "e2bc3aa18103aae5192555ef505dc1c0a09c5c3301d23e53469ba070795b50a9"
+    },
+    {
+      "path": "data/results - step5.4/01 - dataset/curated_endpoint_candidates.csv",
+      "bytes": 34833152,
+      "sha256": "aa2b986661a2b5b65c5ae054e185510d207e951f4b16b8a7c53d3734a9affe06"
+    },
+    {
+      "path": "data/results - step5.4/01 - dataset/curated_external.csv",
+      "bytes": 28909294,
+      "sha256": "3f20ecaa63b2dc038266d8231500a68966ce4a78e85b5ed693f81966c6cc8ffc"
+    },
+    {
+      "path": "data/results - step5.4/01 - dataset/curated_external_all.csv",
+      "bytes": 28938297,
+      "sha256": "dd6abf98a411fb50f3af0c8c5b36fd6dcc59e805a9ec98cdf026eebdba81902a"
+    },
+    {
+      "path": "data/results - step5.4/01 - dataset/dataset_selection_summary.csv",
+      "bytes": 520,
+      "sha256": "c82f5600b3600d9bc494aa52ab26f6fec41869194d57217e9a740f00480bece5"
+    },
+    {
+      "path": "data/results - step5.4/01 - dataset/endpoint_selection.csv",
+      "bytes": 641,
+      "sha256": "575c682ff697ae6c2fd669aea3e3d544f53756cb721caa0f7b4ea9190deaa357"
+    },
+    {
+      "path": "data/results - step5.4/01 - dataset/final_dataset_counts.csv",
+      "bytes": 314,
+      "sha256": "99f2223702eb67aa8f64a02fc67276afe294fe289aa4cd7b4a8726e84f2e6bb0"
+    },
+    {
+      "path": "data/results - step5.4/01 - dataset/input_audit.csv",
+      "bytes": 788,
+      "sha256": "69b4f4b5fa95f5f1bc6ec50046c66e9c6690108c25750413784a7e83916bd53f"
+    },
+    {
+      "path": "data/results - step5.4/02 - structural validation/sensitivity_all_formulations.csv",
+      "bytes": 1989525,
+      "sha256": "9646f7bfb4304f6c6e17e6f25d4736cd95f3a5c00310a4c2cdd6ec686dfb470c"
+    },
+    {
+      "path": "data/results - step5.4/02 - structural validation/structural_calibration.csv",
+      "bytes": 21730,
+      "sha256": "3ae38487ed674bb5607696edec10833dd3797fa772bef0be224ed1beab363635"
+    },
+    {
+      "path": "data/results - step5.4/02 - structural validation/structural_formulation_agreement.csv",
+      "bytes": 220311,
+      "sha256": "975b33fb4dc0b44381dd3558f47e0e779cf80d4f8003d3fb97cb8d9b97968cf9"
+    },
+    {
+      "path": "data/results - step5.4/02 - structural validation/structural_perturbations.csv",
+      "bytes": 28617774,
+      "sha256": "016a9f51766d49e7990ef7c0eb3116c6c45670811977f9640a2e42e8c9decb59"
+    },
+    {
+      "path": "data/results - step5.4/02 - structural validation/structural_scores.csv",
+      "bytes": 17140963,
+      "sha256": "2ab10a85df0e0b2333c71beba0a701eb0385b357f92f35c9c4b63fd0d5e861b5"
+    },
+    {
+      "path": "data/results - step5.4/03 - pairwise validation/controlled_parent_benchmark.csv",
+      "bytes": 283621,
+      "sha256": "1c45d4c98f51b627a666afd204bb668bef9d7e56af7a3b9af528af9ac32207ab"
+    },
+    {
+      "path": "data/results - step5.4/03 - pairwise validation/controlled_parent_scores.csv",
+      "bytes": 29734658,
+      "sha256": "af2a854ff0953f0b72b03ef1f45b2a9a1bb493ef439151a53ab320b9250aec2d"
+    },
+    {
+      "path": "data/results - step5.4/03 - pairwise validation/pairwise_fingerprints.csv",
+      "bytes": 384912,
+      "sha256": "527845203f16f445b6cc0bc453a02f7ed5ff550937561c2f011affa8675319c2"
+    },
+    {
+      "path": "data/results - step5.4/04 - complementarity/matched_NN_pair_summary.csv",
+      "bytes": 224464,
+      "sha256": "05fe502773bceae67c12b420528bf3c2b94256078f52146a2d8ef4583df88872"
+    },
+    {
+      "path": "data/results - step5.4/04 - complementarity/molecular_rank_shifts.csv",
+      "bytes": 12062260,
+      "sha256": "30265a78950c490f6d80a5e11d0c3ec863110ef82470b3e4af41715cbbc64cc4"
+    },
+    {
+      "path": "data/results - step5.4/06 - execution/structural_manifest.json",
+      "bytes": 1202,
+      "sha256": "b3459f4b2e3659679feba5e8408c50cafa1751782c4dd6e61df9b8a764590162"
+    },
+    {
+      "path": "data/results - step6.1/02 - indexed matches/surechembl_all_hits_Tc_ge_070.csv.gz",
+      "bytes": 47062,
+      "sha256": "e3acd8045aaece7efdf019a1ee1ddbbcc4e1f063420698cb3dfdce4c29f22e94"
+    },
+    {
+      "path": "data/results - step6.1/03 - coverage and scores/surechembl_novelty_scores.csv",
+      "bytes": 3997,
+      "sha256": "e144e4f5c464f435b40a919de19382fb5eb7a9de16e5fcec66f546ecc6a896c9"
+    },
+    {
+      "path": "data/results - step6.1/06 - execution/step6_coverage_manifest.json",
+      "bytes": 449,
+      "sha256": "8d67032cd71398a6272884e2357a40c698309b5c7a5d6d65fe1b274f1820a0cb"
+    },
+    {
+      "path": "data/results - step6.2g/02 - AIM-CM comparison/005_AIM_CM_effects_Eq.csv.gz",
+      "bytes": 507,
+      "sha256": "a98dd77ce0538d64051449ad1d8c7d3ba7b2ed177f60880433f9f26daf5f77f8"
+    },
+    {
+      "path": "data/results - step6.2g/03 - DCNS vs P-DCNS/002_DCNS_vs_PDCNS_Eq.csv.gz",
+      "bytes": 26270,
+      "sha256": "2f57a79d6f4aa8006d58fa0b547341075029ed434c95801732cd7d6e4d99b998"
+    },
+    {
+      "path": "data/results - step6.2g/03 - DCNS vs P-DCNS/003_DCNS_vs_PDCNS_Eq_summary.csv.gz",
+      "bytes": 369,
+      "sha256": "a77f654c14356cdaad024da2ae22001ec93d0d94dbefa3c805408f32867ec400"
+    },
+    {
+      "path": "data/results - step6.2g/04 - component contribution/002_DCNS_vs_PDCNS_Eq_contributions.csv.gz",
+      "bytes": 390,
+      "sha256": "2d852724cb54f209a574e898dfdcf64b0ba79c97f0d9bde8567d99c1b2c2fb48"
+    },
+    {
+      "path": "data/results - step6.2g/05 - formulation robustness/002_formulation_robustness.csv.gz",
+      "bytes": 1077,
+      "sha256": "a35d55090bb43f54c9eacd49433d151327b84cbf2c6185ab9892649e6850f96e"
+    },
+    {
+      "path": "data/results - step6.2g/06 - neighborhood sensitivity/002_neighborhood_sensitivity.csv.gz",
+      "bytes": 481,
+      "sha256": "d38da77607f006a8267b2991323a7e0ed2ffb08c6a2ffe5fe190990aa99fea97"
+    },
+    {
+      "path": "data/results - step6.2g/06 - neighborhood sensitivity/003_formulation_and_k_robustness.csv.gz",
+      "bytes": 3143,
+      "sha256": "0bce34302f98fde5ea9b8ed7d93eb66113015c0e4a6501a62b1d434a73438040"
+    },
+    {
+      "path": "data/results - step6.2g/07 - cross-fingerprint robustness/002_cross_fingerprint_robustness.csv.gz",
+      "bytes": 2371,
+      "sha256": "5667940b90b000ae92e094877b24704a6a8b0a3a2995f8134391b7a8a6f6fee2"
+    },
+    {
+      "path": "data/results - step6.2g/08 - calibration anchor sensitivity/004_R_nested_anchor_sensitivity.csv.gz",
+      "bytes": 550,
+      "sha256": "a9c52f41ef769c4407a64f7a0294927dc35d07beed031dc90ce1d38c4b7eabbb"
+    },
+    {
+      "path": "data/results - step6.2g/09 - exact match sensitivity/004_R_patent_identity_policy.csv.gz",
+      "bytes": 5635,
+      "sha256": "97288be618b7177426dedb553ff7c8ca34c64d8950f565b87de549940c18391d"
+    },
+    {
+      "path": "data/results - step6.2g/10 - indexed coverage comparison/002_R_query_inventory.csv.gz",
+      "bytes": 4367,
+      "sha256": "51feed6d78a18cfc14a994c3a2c1313cdeee520621c79ec1f4439c269510c458"
+    },
+    {
+      "path": "data/results - step6.2g/11 - execution/003_progress.json",
+      "bytes": 305,
+      "sha256": "aec2eca65be13abf8187e00edda4b652ca6d91040b9906e115ba1c761a4a6d88"
+    },
+    {
+      "path": "data/results - step6.2g/11 - execution/008_manifest.json",
+      "bytes": 3773,
+      "sha256": "9229649e5187c1bbfa470ff2706b0b2a99b686f166dd6c3dac6ed589261d47aa"
+    },
+    {
+      "path": "data/results_step7/00_full_ranking.csv",
+      "bytes": 27757,
+      "sha256": "e3167851ff9c5477350f3f92eba607fc824978cdcd5227c20a1f4242d9dafba3"
+    },
+    {
+      "path": "data/results_step7/02_overlap.csv",
+      "bytes": 1341,
+      "sha256": "7a99e2e224876e95d2cbc6e0787c602bcddc3bdccf3268f99223090f6dcb42b3"
+    },
+    {
+      "path": "data/results_step7/14_pair_thresholds.csv",
+      "bytes": 370,
+      "sha256": "09298920ce28776067da03b658eeaf7b2c286a072891a364bdcf7b7d131b8952"
+    },
+    {
+      "path": "metadata/S2_selected_scaffolds.json",
+      "bytes": 2606,
+      "sha256": "238ed202c3ef1fb99110f230408dcf1c992cde882b712545f7d69f403bf22bc3"
+    },
+    {
+      "path": "metadata/patent_reference_exclusions/006_slow_molecules.csv.gz",
+      "bytes": 39446,
+      "sha256": "883451f9e67a62b349e4cb96fc7cb011ebbc7e60440740558b55df4d0dbd22b4"
+    },
+    {
+      "path": "metadata/patent_reference_exclusions/007_retry_attempts.csv.gz",
+      "bytes": 6263,
+      "sha256": "3021ae0ff4741fcd8f3ebd821e320365cf48e162cd2cf9e6bae52d029f467b78"
+    },
+    {
+      "path": "metadata/patent_reference_exclusions/008_retry_unresolved.csv.gz",
+      "bytes": 584,
+      "sha256": "81b91da1d79905e35de081adc8ec44d44c89a7f5f3b5ce30f159fc04bb754cc3"
+    },
+    {
+      "path": "metadata/reference_summary.json",
+      "bytes": 929,
+      "sha256": "359c6eea270f6a10b5c9dc48479fb05344fdb96a1499461924a630f0b57745d6"
+    },
+    {
+      "path": "metadata/software_versions.csv",
+      "bytes": 1043,
+      "sha256": "f3e61018ec652b190b8f5e304baf5bbae8f6ce6ebc06c74ac88088b9befd7d43"
+    }
+  ]
+}

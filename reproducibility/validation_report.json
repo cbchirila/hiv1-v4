@@ -1,0 +1,27 @@
+{
+  "study_version": "v16",
+  "snapshot_members": 124,
+  "bundle_unit_tests_passed": 9,
+  "saved_value_checks_passed": 244,
+  "S2_matches_reference": true,
+  "all_eight_PNGs_byte_identical_to_author_v16": true,
+  "reference_png_sha256": {
+    "Figure_S02.png": "799a79265d33a116bee68fba22bf7b786302f96250abc753e3028b95bcd16754",
+    "Figure_S05A.png": "ccbe3dddae7974199a71d0b0cb19bd71f105f16a9fd44959d7387b64041bbfec",
+    "Figure_S05B.png": "b7cda2c30cc6042821c515d6beabcbb95f5fbca119f0f8c0acead7f12701c484",
+    "Figure_S05C.png": "e773885b7bc3ec0480007e7b81af854e5c5d0736a5704f91c1803d7db9854bb8",
+    "Figure_S05D.png": "0dd2113f30f59108ca8ddc73a450d2c972da7eeb1bb38a32800334748347219a",
+    "Figure_S06.png": "6294bedddc6b7a4ff34cf4837ebde08e63e3226df551b7f4b9180d2483d6fcd6",
+    "Figure_S08A.png": "f5db79b05710075f9f8dd1f1dffddfead61247cd9847f06efeb33cc49de3297e",
+    "Figure_S08B.png": "000db70e18952481dcadd342e0a26a7a997b473c722e067fbe7a184b2a75a8ef"
+  },
+  "figure_only_validation_environment": {
+    "Python": "3.10.10",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "RDKit": "2025.03.3"
+  },
+  "scientific_analyses_rerun": false,
+  "original_root_analysis_sources_modified": false
+}
