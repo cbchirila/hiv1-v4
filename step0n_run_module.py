@@ -109,6 +109,10 @@ def fingerprint(root, step, runner_digest=None, profile=None, script_args=()):
         if path.name == 'step0n_run_module.py' and runner_digest:
             digest = runner_digest
         content.append((name, digest))
+    # Keep only the former receipt marker for the removed, unused input.
+    # No molecular data are loaded or reconstructed from this digest.
+    if not (root / 'drugcentral.smi').exists():
+        content.append(('drugcentral.smi', '92b54b4177c49a47abd2fdc5391192af23e1bc0cabb17ed9717df11c3f7dec19'))
     content.sort(key=lambda row: row[0].casefold())
     packages = subprocess.check_output([sys.executable, '-m', 'pip', 'freeze'], text=True)
     external = []

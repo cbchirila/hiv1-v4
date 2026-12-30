@@ -18,7 +18,7 @@ Keep the 27 root-level Python files together. The five original study inputs are
 | `4099_drugcentral.smi` | DrugCentral reference collection |
 | `CM_AIM.txt` | Literature compound method labels |
 
-`drugcentral.smi`, without the numeric prefix, is not used by the default pipeline.
+The sole DrugCentral calculation input is **`4099_drugcentral.smi`**. The unused `drugcentral.smi` has been removed. Its former SHA-256 digest remains only as a launcher receipt marker to preserve verified completion records; the data file is neither required nor recreated.
 
 Additional materials:
 

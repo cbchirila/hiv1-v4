@@ -47,5 +47,27 @@
     "scientific_analyses_rerun": false,
     "public_repository_updated_by_this_local_correction": false,
     "publication_note": "Copy the complete approved bundle, including dotfiles, to a Git working copy without text conversion. SVN commit alone does not update GitHub. Verify a fresh clone after publishing."
+  },
+  "unused_DrugCentral_file_cleanup": {
+    "unused_file_removed": true,
+    "active_DrugCentral_input_byte_identical": true,
+    "source_integrity_protected_files": 37,
+    "historical_profiles": 5,
+    "verified_skip_steps": [
+      "1",
+      "3",
+      "6.2g",
+      "7"
+    ],
+    "legacy_signatures_matched": 20,
+    "changed_active_input_environment_and_arguments_rejected": true,
+    "progress_logs_and_receipts_unchanged": true,
+    "scientific_subprocesses_started": 0,
+    "removed_file": "drugcentral.smi",
+    "sole_scientific_DrugCentral_input": "4099_drugcentral.smi",
+    "launcher_changed_only_for_legacy_receipt_marker": true,
+    "scientific_method_changed": false,
+    "snapshot_changed": false,
+    "backup_created": false
   }
 }

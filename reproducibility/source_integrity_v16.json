@@ -38,14 +38,9 @@
       "lf_sha256": "54ceb2fb2b2f30a2b1718ba278b0e010687237290a55950a2ece5d01b33851ff"
     },
     "checkpoint_source_compatibility.json": {
-      "bytes": 300602,
-      "sha256": "24b9703de11a2a685d1584b0fba6c09b650ae2d0c11dec2a7664ae414a145314",
-      "lf_sha256": "7a7a24077d2c0984c8611b576e5a075ad7bca48b5d55a7cd9b8891e4180f0c6b"
-    },
-    "drugcentral.smi": {
-      "bytes": 302884,
-      "sha256": "92b54b4177c49a47abd2fdc5391192af23e1bc0cabb17ed9717df11c3f7dec19",
-      "lf_sha256": "3b7e11158fc884ac1629a658382f8ce0eb0a82e41a2589b72a63ac66f853c957"
+      "bytes": 309784,
+      "sha256": "80fd64d0834e33abc8ed35d4a876d9a89f653754256bcc14db613ec67961567f",
+      "lf_sha256": "80fd64d0834e33abc8ed35d4a876d9a89f653754256bcc14db613ec67961567f"
     },
     "requirements-lock-linux.txt": {
       "bytes": 1380,
@@ -123,9 +118,9 @@
       "lf_sha256": "585b70f923a63b0aab6593b55e741173954324057696db2d19402d4748150161"
     },
     "step0n_run_module.py": {
-      "bytes": 9111,
-      "sha256": "fd62fb4c98036d57f3e27b5c927f75babaf9499120486dc6d369255310d293a6",
-      "lf_sha256": "e492b2f403aea76a4bc4ce0cb8df9efc81283853d22f325874316ce5315d7664"
+      "bytes": 9418,
+      "sha256": "4dedfebfaaa82f568494827fb2cfe8651838cca63aac0f4e76b72cb80c430378",
+      "lf_sha256": "1f7520dcb54fb6940d8b3671a5285dcf2ccafc38866ee6b112e7a023a8378e65"
     },
     "step1_standardization_descriptors_ro5.py": {
       "bytes": 32413,

@@ -266,7 +266,7 @@
       ]
     },
     "step0n_run_module.py": {
-      "current_sha256": "fd62fb4c98036d57f3e27b5c927f75babaf9499120486dc6d369255310d293a6",
+      "current_sha256": "4dedfebfaaa82f568494827fb2cfe8651838cca63aac0f4e76b72cb80c430378",
       "versions": [
         {
           "name": "step0_run_module.py",
@@ -282,6 +282,11 @@
           "name": "step0n_run_module.py",
           "sha256": "4870e48f03b8d000f90b6c351b2e36f6d9df2a73eed6d913d187601aadee63d6",
           "profile": "letters"
+        },
+        {
+          "name": "step0n_run_module.py",
+          "sha256": "fd62fb4c98036d57f3e27b5c927f75babaf9499120486dc6d369255310d293a6",
+          "source_zlib_base64": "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"
         }
       ]
     },
@@ -1051,6 +1056,126 @@
           "sha256": "99df316faece51a0af6b4ce1d5e2c2c7559d0fe6ad377fd97495a5c5a1c46eb5"
         }
       }
+    },
+    {
+      "name": "v16_before_unused_drugcentral_removal",
+      "files": {
+        "step0a_download_surechembl.py": {
+          "name": "step0a_download_surechembl.py",
+          "sha256": "f3c8808757022868d187df3e0cf3e176703c916b05243d797ddc9a0a44d61b6b"
+        },
+        "step0b_verify_env4.py": {
+          "name": "step0b_verify_env4.py",
+          "sha256": "b70de23cfe0c87b466e00eade261156ae56f233c859e747a19ef850017a15f21"
+        },
+        "step0c_pipeline_config.py": {
+          "name": "step0c_pipeline_config.py",
+          "sha256": "daaa01a0e00521753ab2a3c9533af5a5d6a85956797d0b7dfaa7dd7a37f6b1ec"
+        },
+        "step0d_result_layout.py": {
+          "name": "step0d_result_layout.py",
+          "sha256": "d006bfe1a28198d576b5ddc5b9f7af34195fc3b969b215ae21d4bca0843b581f"
+        },
+        "step0e_molecular_registry.py": {
+          "name": "step0e_molecular_registry.py",
+          "sha256": "167adcad57a52a22cbd3d98a937b626165d84f14df1532f079def6978d0ea291"
+        },
+        "step0f_dcns_core.py": {
+          "name": "step0f_dcns_core.py",
+          "sha256": "8ea7cc6cfd0a069f76b637d774fbfaaa080d7e23a92caf3d837acda46291b155"
+        },
+        "step0g_dcns_calibration.py": {
+          "name": "step0g_dcns_calibration.py",
+          "sha256": "272dd60f3fd78029f221f05ef6f84187621bfb38acebb32ea23949314161a319"
+        },
+        "step0h_output_sequence.py": {
+          "name": "step0h_output_sequence.py",
+          "sha256": "69d2851bb90cfbd1f2587f6b3cd2767ac4a4941290ddc8f5418812a6225f80a9"
+        },
+        "step0i_csv_groups.py": {
+          "name": "step0i_csv_groups.py",
+          "sha256": "4f2d7c1dac724c47c8425972326e6203fb31ad66b45b0fe02dc83b07319ae3de"
+        },
+        "step0j_patent_reference_csv.py": {
+          "name": "step0j_patent_reference_csv.py",
+          "sha256": "e086f25c62f05dbffed6405bef566f6f97b657d58c89affa81982bd566999e50"
+        },
+        "step0k_step62_cpu.py": {
+          "name": "step0k_step62_cpu.py",
+          "sha256": "6091ba22f191e9a85f230215db75b082f225c2de3889740388a517952ed1887b"
+        },
+        "step0l_checkpoint_signature.py": {
+          "name": "step0l_checkpoint_signature.py",
+          "sha256": "c61e72371f3bf9ee467b2c91ca40485ed043fddeff06392fe8c552dbbe6329f9"
+        },
+        "step0m_progress.py": {
+          "name": "step0m_progress.py",
+          "sha256": "bb94a2e23b77cbe29b53601ff5629243f04b4691e90f901963d4d28a91c5eafd"
+        },
+        "step0n_run_module.py": {
+          "name": "step0n_run_module.py",
+          "sha256": "fd62fb4c98036d57f3e27b5c927f75babaf9499120486dc6d369255310d293a6"
+        },
+        "step1_standardization_descriptors_ro5.py": {
+          "name": "step1_standardization_descriptors_ro5.py",
+          "sha256": "ec70267411fd35eebad31f8170616369d4b187f86746166f6640403edf517366"
+        },
+        "step2_scaffolds_diversity_networks.py": {
+          "name": "step2_scaffolds_diversity_networks.py",
+          "sha256": "ed0eaa54ae72ae72bffea4266a929fcdcf31fc299d9ff3551553788da41b3739"
+        },
+        "step3_chemical_space_dimensionality_reduction.py": {
+          "name": "step3_chemical_space_dimensionality_reduction.py",
+          "sha256": "4e2088c5efd98d56b7db7e127d5a65c903af21636ed15b9ba6426a49ad2fa65d"
+        },
+        "step4_clustering_bitbirch_isim_pac.py": {
+          "name": "step4_clustering_bitbirch_isim_pac.py",
+          "sha256": "b1668770b589084e909e74d35bfb94ef16b9f01362cee5369679b034636977ab"
+        },
+        "step5.0_structural_novelty_dcns_calibration.py": {
+          "name": "step5.0_structural_novelty_dcns_calibration.py",
+          "sha256": "23cb8f9f150bcde9e19b6ef398f30037dfda0e0510cf550a88152c5875460d5e"
+        },
+        "step5.1_dcns_weight_sensitivity.py": {
+          "name": "step5.1_dcns_weight_sensitivity.py",
+          "sha256": "076e3e3d058054160cfe096ba2475b0771cfb30aef6acedd30814070f122be61"
+        },
+        "step5.2_neighbor_verification_local_density.py": {
+          "name": "step5.2_neighbor_verification_local_density.py",
+          "sha256": "64520d7f5e3f3213d6c108aeba6c6623a6d927faa0fe7f98fe84779ba9642e0b"
+        },
+        "step5.3_calibration_anchor_stability.py": {
+          "name": "step5.3_calibration_anchor_stability.py",
+          "sha256": "0e2bb6896d233da04f0692b3100fea01a6bca49b3696f9df226339f0c13ac93f"
+        },
+        "step5.4_external_validation_chembl.py": {
+          "name": "step5.4_external_validation_chembl.py",
+          "sha256": "97b24c2af7e53d79d5453ff9db9974c00d097ac9507643a50b57beff97b9d803"
+        },
+        "step6.1_patent_coverage_surechembl.py": {
+          "name": "step6.1_patent_coverage_surechembl.py",
+          "sha256": "e445dcc0f43935a21678be8c1945ce94cd3cb6cf2fcf2ecaaad76b48856a09b4"
+        },
+        "step6.2_patent_novelty_pdcns.py": {
+          "name": "step6.2_patent_novelty_pdcns.py",
+          "sha256": "e066becbe87b4215da030e236c1628722ecae3a52bd829cec1dd98a318afddb6"
+        },
+        "step6.2g_patent_novelty_pdcns.py": {
+          "name": "step6.2g_patent_novelty_pdcns.py",
+          "sha256": "cd9cfc18b99627cb47e43bbf824e4d04510cc79bdba4c1ef0bec85e2d6380521"
+        },
+        "step7_dcns_ranking_patent_case_study.py": {
+          "name": "step7_dcns_ranking_patent_case_study.py",
+          "sha256": "5e209be9345ad8053ae4f80caefff503a4b8bbbb8e0c18214d29327c4e6fb1aa"
+        }
+      }
     }
-  ]
+  ],
+  "retired_signature_inputs": {
+    "drugcentral.smi": {
+      "sha256": "92b54b4177c49a47abd2fdc5391192af23e1bc0cabb17ed9717df11c3f7dec19",
+      "bytes": 302884,
+      "reason": "Unused by scientific calculations; retained as a digest-only legacy receipt marker. The sole DrugCentral calculation input remains 4099_drugcentral.smi."
+    }
+  }
 }
