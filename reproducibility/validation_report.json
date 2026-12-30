@@ -23,7 +23,7 @@
     "RDKit": "2025.03.3"
   },
   "scientific_analyses_rerun": false,
-  "original_root_analysis_sources_modified": false,
+  "original_root_analysis_sources_modified": true,
   "publication_integrity_correction": {
     "required_dotfiles": [
       ".gitattributes",
@@ -68,6 +68,35 @@
     "launcher_changed_only_for_legacy_receipt_marker": true,
     "scientific_method_changed": false,
     "snapshot_changed": false,
+    "backup_created": false
+  },
+  "scientific_calculation_logic_modified": false,
+  "portable_LF_correction": {
+    "protected_files": 37,
+    "all_protected_text_uses_LF": true,
+    "LF_upload_simulation_passed": true,
+    "git_clone_with_autocrlf_true_passed": true,
+    "historical_profiles_enabled": 6,
+    "prior_receipt_signatures_recognized": 72,
+    "verified_skip_cases": [
+      "1",
+      "3",
+      "6.2 CPU",
+      "6.2g GPU",
+      "7 CPU",
+      "7 GPU"
+    ],
+    "saved_progress_and_receipts_unchanged": true,
+    "changed_scientific_input_source_environment_and_arguments_rejected": true,
+    "source_integrity_tests_passed": 9,
+    "scientific_Python_AST_unchanged": true,
+    "scientific_subprocesses_started": 0,
+    "source_changes_scope": "Line endings only for the nine reported files; launcher and checkpoint infrastructure support verified pre-normalization receipt source/input hashes. No formula, parameter, seed or scientific procedure changed.",
+    "chemical_records_and_method_labels_unchanged": true,
+    "dependency_versions_unchanged": true,
+    "snapshot_unchanged": true,
+    "local_folder_only": true,
+    "published_to_GitHub": false,
     "backup_created": false
   }
 }

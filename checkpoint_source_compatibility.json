@@ -226,7 +226,7 @@
       ]
     },
     "step0l_checkpoint_signature.py": {
-      "current_sha256": "c61e72371f3bf9ee467b2c91ca40485ed043fddeff06392fe8c552dbbe6329f9",
+      "current_sha256": "9e20381afc5594c9f96b2dba0f03a638b8084549b7a14297ac2e02f27a28fe35",
       "versions": [
         {
           "name": "step0_checkpoint_signature.py",
@@ -242,11 +242,16 @@
           "name": "step0l_checkpoint_signature.py",
           "sha256": "4a841631cb52f0e7a011763cb855933df00700eb4bfd75c876912d4aa31b0a79",
           "profile": "letters"
+        },
+        {
+          "name": "step0l_checkpoint_signature.py",
+          "sha256": "c61e72371f3bf9ee467b2c91ca40485ed043fddeff06392fe8c552dbbe6329f9",
+          "source_zlib_base64": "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"
         }
       ]
     },
     "step0m_progress.py": {
-      "current_sha256": "bb94a2e23b77cbe29b53601ff5629243f04b4691e90f901963d4d28a91c5eafd",
+      "current_sha256": "585b70f923a63b0aab6593b55e741173954324057696db2d19402d4748150161",
       "versions": [
         {
           "name": "step0_progress.py",
@@ -266,7 +271,7 @@
       ]
     },
     "step0n_run_module.py": {
-      "current_sha256": "4dedfebfaaa82f568494827fb2cfe8651838cca63aac0f4e76b72cb80c430378",
+      "current_sha256": "dd328a0f1fdeeb885c67945e2ef20e6c3368dce879580a00445aada31e564448",
       "versions": [
         {
           "name": "step0_run_module.py",
@@ -287,6 +292,11 @@
           "name": "step0n_run_module.py",
           "sha256": "fd62fb4c98036d57f3e27b5c927f75babaf9499120486dc6d369255310d293a6",
           "source_zlib_base64": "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"
+        },
+        {
+          "name": "step0n_run_module.py",
+          "sha256": "4dedfebfaaa82f568494827fb2cfe8651838cca63aac0f4e76b72cb80c430378",
+          "source_zlib_base64": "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"
         }
       ]
     },
@@ -540,7 +550,7 @@
       ]
     },
     "step7_dcns_ranking_patent_case_study.py": {
-      "current_sha256": "5e209be9345ad8053ae4f80caefff503a4b8bbbb8e0c18214d29327c4e6fb1aa",
+      "current_sha256": "3710aeffcaae0988b0d0dd786debafcdea8b516e831f4c59cada9ade9a23b866",
       "versions": [
         {
           "name": "step7_dcns_ranking_patent_case_study.py",
@@ -716,6 +726,36 @@
           "name": "step7_dcns_ranking_patent_case_study.py",
           "sha256": "99df316faece51a0af6b4ce1d5e2c2c7559d0fe6ad377fd97495a5c5a1c46eb5"
         }
+      },
+      "input_files": {
+        "123_cpds.smi": {
+          "name": "123_cpds.smi",
+          "sha256": "845a760f8b2d3abac092c42a5246b363476c883374ea266377345f220cdbff5a"
+        },
+        "32_appHIV.smi": {
+          "name": "32_appHIV.smi",
+          "sha256": "e86379295b9d831bd9467c05edd9045d2380f00f612e4ff64de645879b70f52c"
+        },
+        "4099_drugcentral.smi": {
+          "name": "4099_drugcentral.smi",
+          "sha256": "b65414fd3b96db2fdd4458fd5193354dc4578b116f02611854b5cf24a5ddfb71"
+        },
+        "7530_chembl.smi": {
+          "name": "7530_chembl.smi",
+          "sha256": "9ca637519a9dbfc1d692ab9126b027ca5d25dc5d75e78b453e16084594b5a917"
+        },
+        "CM_AIM.txt": {
+          "name": "CM_AIM.txt",
+          "sha256": "6cebe2fc20d9dc2904fc32e797a85760acbd24ccbe4617c938e4c34c2690f149"
+        },
+        "requirements-lock-linux.txt": {
+          "name": "requirements-lock-linux.txt",
+          "sha256": "c9ec54a7338c9518abc7463e103e54524a9df9666db70c421b3ae374d18f10e0"
+        },
+        "requirements-lock-windows.txt": {
+          "name": "requirements-lock-windows.txt",
+          "sha256": "c9ec54a7338c9518abc7463e103e54524a9df9666db70c421b3ae374d18f10e0"
+        }
       }
     },
     {
@@ -828,6 +868,36 @@
         "step7_dcns_ranking_patent_case_study.py": {
           "name": "step7_dcns_ranking_patent_case_study.py",
           "sha256": "3c3b6465c1ccd0ce77b3759baadafb0437b9eb7ef7012ff0b012522ce37de999"
+        }
+      },
+      "input_files": {
+        "123_cpds.smi": {
+          "name": "123_cpds.smi",
+          "sha256": "845a760f8b2d3abac092c42a5246b363476c883374ea266377345f220cdbff5a"
+        },
+        "32_appHIV.smi": {
+          "name": "32_appHIV.smi",
+          "sha256": "e86379295b9d831bd9467c05edd9045d2380f00f612e4ff64de645879b70f52c"
+        },
+        "4099_drugcentral.smi": {
+          "name": "4099_drugcentral.smi",
+          "sha256": "b65414fd3b96db2fdd4458fd5193354dc4578b116f02611854b5cf24a5ddfb71"
+        },
+        "7530_chembl.smi": {
+          "name": "7530_chembl.smi",
+          "sha256": "9ca637519a9dbfc1d692ab9126b027ca5d25dc5d75e78b453e16084594b5a917"
+        },
+        "CM_AIM.txt": {
+          "name": "CM_AIM.txt",
+          "sha256": "6cebe2fc20d9dc2904fc32e797a85760acbd24ccbe4617c938e4c34c2690f149"
+        },
+        "requirements-lock-linux.txt": {
+          "name": "requirements-lock-linux.txt",
+          "sha256": "c9ec54a7338c9518abc7463e103e54524a9df9666db70c421b3ae374d18f10e0"
+        },
+        "requirements-lock-windows.txt": {
+          "name": "requirements-lock-windows.txt",
+          "sha256": "c9ec54a7338c9518abc7463e103e54524a9df9666db70c421b3ae374d18f10e0"
         }
       }
     },
@@ -942,6 +1012,36 @@
           "name": "step7_dcns_ranking_patent_case_study.py",
           "sha256": "5e209be9345ad8053ae4f80caefff503a4b8bbbb8e0c18214d29327c4e6fb1aa"
         }
+      },
+      "input_files": {
+        "123_cpds.smi": {
+          "name": "123_cpds.smi",
+          "sha256": "845a760f8b2d3abac092c42a5246b363476c883374ea266377345f220cdbff5a"
+        },
+        "32_appHIV.smi": {
+          "name": "32_appHIV.smi",
+          "sha256": "e86379295b9d831bd9467c05edd9045d2380f00f612e4ff64de645879b70f52c"
+        },
+        "4099_drugcentral.smi": {
+          "name": "4099_drugcentral.smi",
+          "sha256": "b65414fd3b96db2fdd4458fd5193354dc4578b116f02611854b5cf24a5ddfb71"
+        },
+        "7530_chembl.smi": {
+          "name": "7530_chembl.smi",
+          "sha256": "9ca637519a9dbfc1d692ab9126b027ca5d25dc5d75e78b453e16084594b5a917"
+        },
+        "CM_AIM.txt": {
+          "name": "CM_AIM.txt",
+          "sha256": "6cebe2fc20d9dc2904fc32e797a85760acbd24ccbe4617c938e4c34c2690f149"
+        },
+        "requirements-lock-linux.txt": {
+          "name": "requirements-lock-linux.txt",
+          "sha256": "c9ec54a7338c9518abc7463e103e54524a9df9666db70c421b3ae374d18f10e0"
+        },
+        "requirements-lock-windows.txt": {
+          "name": "requirements-lock-windows.txt",
+          "sha256": "c9ec54a7338c9518abc7463e103e54524a9df9666db70c421b3ae374d18f10e0"
+        }
       }
     },
     {
@@ -1054,6 +1154,36 @@
         "step7_dcns_ranking_patent_case_study.py": {
           "name": "step7_dcns_ranking_patent_case_study.py",
           "sha256": "99df316faece51a0af6b4ce1d5e2c2c7559d0fe6ad377fd97495a5c5a1c46eb5"
+        }
+      },
+      "input_files": {
+        "123_cpds.smi": {
+          "name": "123_cpds.smi",
+          "sha256": "845a760f8b2d3abac092c42a5246b363476c883374ea266377345f220cdbff5a"
+        },
+        "32_appHIV.smi": {
+          "name": "32_appHIV.smi",
+          "sha256": "e86379295b9d831bd9467c05edd9045d2380f00f612e4ff64de645879b70f52c"
+        },
+        "4099_drugcentral.smi": {
+          "name": "4099_drugcentral.smi",
+          "sha256": "b65414fd3b96db2fdd4458fd5193354dc4578b116f02611854b5cf24a5ddfb71"
+        },
+        "7530_chembl.smi": {
+          "name": "7530_chembl.smi",
+          "sha256": "9ca637519a9dbfc1d692ab9126b027ca5d25dc5d75e78b453e16084594b5a917"
+        },
+        "CM_AIM.txt": {
+          "name": "CM_AIM.txt",
+          "sha256": "6cebe2fc20d9dc2904fc32e797a85760acbd24ccbe4617c938e4c34c2690f149"
+        },
+        "requirements-lock-linux.txt": {
+          "name": "requirements-lock-linux.txt",
+          "sha256": "c9ec54a7338c9518abc7463e103e54524a9df9666db70c421b3ae374d18f10e0"
+        },
+        "requirements-lock-windows.txt": {
+          "name": "requirements-lock-windows.txt",
+          "sha256": "c9ec54a7338c9518abc7463e103e54524a9df9666db70c421b3ae374d18f10e0"
         }
       }
     },
@@ -1168,6 +1298,179 @@
           "name": "step7_dcns_ranking_patent_case_study.py",
           "sha256": "5e209be9345ad8053ae4f80caefff503a4b8bbbb8e0c18214d29327c4e6fb1aa"
         }
+      },
+      "input_files": {
+        "123_cpds.smi": {
+          "name": "123_cpds.smi",
+          "sha256": "845a760f8b2d3abac092c42a5246b363476c883374ea266377345f220cdbff5a"
+        },
+        "32_appHIV.smi": {
+          "name": "32_appHIV.smi",
+          "sha256": "e86379295b9d831bd9467c05edd9045d2380f00f612e4ff64de645879b70f52c"
+        },
+        "4099_drugcentral.smi": {
+          "name": "4099_drugcentral.smi",
+          "sha256": "b65414fd3b96db2fdd4458fd5193354dc4578b116f02611854b5cf24a5ddfb71"
+        },
+        "7530_chembl.smi": {
+          "name": "7530_chembl.smi",
+          "sha256": "9ca637519a9dbfc1d692ab9126b027ca5d25dc5d75e78b453e16084594b5a917"
+        },
+        "CM_AIM.txt": {
+          "name": "CM_AIM.txt",
+          "sha256": "6cebe2fc20d9dc2904fc32e797a85760acbd24ccbe4617c938e4c34c2690f149"
+        },
+        "requirements-lock-linux.txt": {
+          "name": "requirements-lock-linux.txt",
+          "sha256": "c9ec54a7338c9518abc7463e103e54524a9df9666db70c421b3ae374d18f10e0"
+        },
+        "requirements-lock-windows.txt": {
+          "name": "requirements-lock-windows.txt",
+          "sha256": "c9ec54a7338c9518abc7463e103e54524a9df9666db70c421b3ae374d18f10e0"
+        }
+      }
+    },
+    {
+      "name": "v16_before_portable_LF_normalization",
+      "files": {
+        "step0a_download_surechembl.py": {
+          "name": "step0a_download_surechembl.py",
+          "sha256": "f3c8808757022868d187df3e0cf3e176703c916b05243d797ddc9a0a44d61b6b"
+        },
+        "step0b_verify_env4.py": {
+          "name": "step0b_verify_env4.py",
+          "sha256": "b70de23cfe0c87b466e00eade261156ae56f233c859e747a19ef850017a15f21"
+        },
+        "step0c_pipeline_config.py": {
+          "name": "step0c_pipeline_config.py",
+          "sha256": "daaa01a0e00521753ab2a3c9533af5a5d6a85956797d0b7dfaa7dd7a37f6b1ec"
+        },
+        "step0d_result_layout.py": {
+          "name": "step0d_result_layout.py",
+          "sha256": "d006bfe1a28198d576b5ddc5b9f7af34195fc3b969b215ae21d4bca0843b581f"
+        },
+        "step0e_molecular_registry.py": {
+          "name": "step0e_molecular_registry.py",
+          "sha256": "167adcad57a52a22cbd3d98a937b626165d84f14df1532f079def6978d0ea291"
+        },
+        "step0f_dcns_core.py": {
+          "name": "step0f_dcns_core.py",
+          "sha256": "8ea7cc6cfd0a069f76b637d774fbfaaa080d7e23a92caf3d837acda46291b155"
+        },
+        "step0g_dcns_calibration.py": {
+          "name": "step0g_dcns_calibration.py",
+          "sha256": "272dd60f3fd78029f221f05ef6f84187621bfb38acebb32ea23949314161a319"
+        },
+        "step0h_output_sequence.py": {
+          "name": "step0h_output_sequence.py",
+          "sha256": "69d2851bb90cfbd1f2587f6b3cd2767ac4a4941290ddc8f5418812a6225f80a9"
+        },
+        "step0i_csv_groups.py": {
+          "name": "step0i_csv_groups.py",
+          "sha256": "4f2d7c1dac724c47c8425972326e6203fb31ad66b45b0fe02dc83b07319ae3de"
+        },
+        "step0j_patent_reference_csv.py": {
+          "name": "step0j_patent_reference_csv.py",
+          "sha256": "e086f25c62f05dbffed6405bef566f6f97b657d58c89affa81982bd566999e50"
+        },
+        "step0k_step62_cpu.py": {
+          "name": "step0k_step62_cpu.py",
+          "sha256": "6091ba22f191e9a85f230215db75b082f225c2de3889740388a517952ed1887b"
+        },
+        "step0l_checkpoint_signature.py": {
+          "name": "step0l_checkpoint_signature.py",
+          "sha256": "c61e72371f3bf9ee467b2c91ca40485ed043fddeff06392fe8c552dbbe6329f9"
+        },
+        "step0m_progress.py": {
+          "name": "step0m_progress.py",
+          "sha256": "bb94a2e23b77cbe29b53601ff5629243f04b4691e90f901963d4d28a91c5eafd"
+        },
+        "step0n_run_module.py": {
+          "name": "step0n_run_module.py",
+          "sha256": "4dedfebfaaa82f568494827fb2cfe8651838cca63aac0f4e76b72cb80c430378"
+        },
+        "step1_standardization_descriptors_ro5.py": {
+          "name": "step1_standardization_descriptors_ro5.py",
+          "sha256": "ec70267411fd35eebad31f8170616369d4b187f86746166f6640403edf517366"
+        },
+        "step2_scaffolds_diversity_networks.py": {
+          "name": "step2_scaffolds_diversity_networks.py",
+          "sha256": "ed0eaa54ae72ae72bffea4266a929fcdcf31fc299d9ff3551553788da41b3739"
+        },
+        "step3_chemical_space_dimensionality_reduction.py": {
+          "name": "step3_chemical_space_dimensionality_reduction.py",
+          "sha256": "4e2088c5efd98d56b7db7e127d5a65c903af21636ed15b9ba6426a49ad2fa65d"
+        },
+        "step4_clustering_bitbirch_isim_pac.py": {
+          "name": "step4_clustering_bitbirch_isim_pac.py",
+          "sha256": "b1668770b589084e909e74d35bfb94ef16b9f01362cee5369679b034636977ab"
+        },
+        "step5.0_structural_novelty_dcns_calibration.py": {
+          "name": "step5.0_structural_novelty_dcns_calibration.py",
+          "sha256": "23cb8f9f150bcde9e19b6ef398f30037dfda0e0510cf550a88152c5875460d5e"
+        },
+        "step5.1_dcns_weight_sensitivity.py": {
+          "name": "step5.1_dcns_weight_sensitivity.py",
+          "sha256": "076e3e3d058054160cfe096ba2475b0771cfb30aef6acedd30814070f122be61"
+        },
+        "step5.2_neighbor_verification_local_density.py": {
+          "name": "step5.2_neighbor_verification_local_density.py",
+          "sha256": "64520d7f5e3f3213d6c108aeba6c6623a6d927faa0fe7f98fe84779ba9642e0b"
+        },
+        "step5.3_calibration_anchor_stability.py": {
+          "name": "step5.3_calibration_anchor_stability.py",
+          "sha256": "0e2bb6896d233da04f0692b3100fea01a6bca49b3696f9df226339f0c13ac93f"
+        },
+        "step5.4_external_validation_chembl.py": {
+          "name": "step5.4_external_validation_chembl.py",
+          "sha256": "97b24c2af7e53d79d5453ff9db9974c00d097ac9507643a50b57beff97b9d803"
+        },
+        "step6.1_patent_coverage_surechembl.py": {
+          "name": "step6.1_patent_coverage_surechembl.py",
+          "sha256": "e445dcc0f43935a21678be8c1945ce94cd3cb6cf2fcf2ecaaad76b48856a09b4"
+        },
+        "step6.2_patent_novelty_pdcns.py": {
+          "name": "step6.2_patent_novelty_pdcns.py",
+          "sha256": "e066becbe87b4215da030e236c1628722ecae3a52bd829cec1dd98a318afddb6"
+        },
+        "step6.2g_patent_novelty_pdcns.py": {
+          "name": "step6.2g_patent_novelty_pdcns.py",
+          "sha256": "cd9cfc18b99627cb47e43bbf824e4d04510cc79bdba4c1ef0bec85e2d6380521"
+        },
+        "step7_dcns_ranking_patent_case_study.py": {
+          "name": "step7_dcns_ranking_patent_case_study.py",
+          "sha256": "5e209be9345ad8053ae4f80caefff503a4b8bbbb8e0c18214d29327c4e6fb1aa"
+        }
+      },
+      "input_files": {
+        "123_cpds.smi": {
+          "name": "123_cpds.smi",
+          "sha256": "845a760f8b2d3abac092c42a5246b363476c883374ea266377345f220cdbff5a"
+        },
+        "32_appHIV.smi": {
+          "name": "32_appHIV.smi",
+          "sha256": "e86379295b9d831bd9467c05edd9045d2380f00f612e4ff64de645879b70f52c"
+        },
+        "4099_drugcentral.smi": {
+          "name": "4099_drugcentral.smi",
+          "sha256": "b65414fd3b96db2fdd4458fd5193354dc4578b116f02611854b5cf24a5ddfb71"
+        },
+        "7530_chembl.smi": {
+          "name": "7530_chembl.smi",
+          "sha256": "9ca637519a9dbfc1d692ab9126b027ca5d25dc5d75e78b453e16084594b5a917"
+        },
+        "CM_AIM.txt": {
+          "name": "CM_AIM.txt",
+          "sha256": "6cebe2fc20d9dc2904fc32e797a85760acbd24ccbe4617c938e4c34c2690f149"
+        },
+        "requirements-lock-linux.txt": {
+          "name": "requirements-lock-linux.txt",
+          "sha256": "c9ec54a7338c9518abc7463e103e54524a9df9666db70c421b3ae374d18f10e0"
+        },
+        "requirements-lock-windows.txt": {
+          "name": "requirements-lock-windows.txt",
+          "sha256": "c9ec54a7338c9518abc7463e103e54524a9df9666db70c421b3ae374d18f10e0"
+        }
       }
     }
   ],
@@ -1177,5 +1480,29 @@
       "bytes": 302884,
       "reason": "Unused by scientific calculations; retained as a digest-only legacy receipt marker. The sole DrugCentral calculation input remains 4099_drugcentral.smi."
     }
-  }
+  },
+  "receipt_inputs": {
+    "123_cpds.smi": {
+      "current_sha256": "0ddedc621c08bd8c9f24131b3c43f65f3ee5286516e2d4e6625b0456ba737500"
+    },
+    "32_appHIV.smi": {
+      "current_sha256": "51a365228daea756678d5a2fcc6a89a61372f7ed1da3a9a943e1a8c91d5f89d5"
+    },
+    "4099_drugcentral.smi": {
+      "current_sha256": "b1cd3ba44e2a8fcb5adbda9e2f2458a9243001a706169239617c262cbcd2188b"
+    },
+    "7530_chembl.smi": {
+      "current_sha256": "803641b8f009b3243319839d8e032c6b3d0f39d0803b91d75bc4c444f04e5d49"
+    },
+    "CM_AIM.txt": {
+      "current_sha256": "54ceb2fb2b2f30a2b1718ba278b0e010687237290a55950a2ece5d01b33851ff"
+    },
+    "requirements-lock-linux.txt": {
+      "current_sha256": "3446976233550827639e4b5234590dfee6728f43a6dc042a3edb107e0763776e"
+    },
+    "requirements-lock-windows.txt": {
+      "current_sha256": "3446976233550827639e4b5234590dfee6728f43a6dc042a3edb107e0763776e"
+    }
+  },
+  "portable_text_format": "LF for all source-integrity-protected text; old receipt source/input hashes are retained only behind exact current-source and input verification."
 }

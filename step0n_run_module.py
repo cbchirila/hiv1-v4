@@ -104,6 +104,8 @@ def fingerprint(root, step, runner_digest=None, profile=None, script_args=()):
         if not path.is_file():
             continue
         record = profile['files'][path.name] if profile and path.suffix == '.py' else None
+        if profile and record is None:
+            record = profile.get('input_files', {}).get(path.name)
         name = record['name'] if record else path.name
         digest = record['sha256'] if record else hashlib.sha256(path.read_bytes()).hexdigest()
         if path.name == 'step0n_run_module.py' and runner_digest:

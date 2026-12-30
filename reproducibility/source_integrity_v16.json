@@ -13,43 +13,43 @@
       "lf_sha256": "35743dc311611200b1da0f1f062c3cbc070be366ff5720a6e849dc25e5a22338"
     },
     "123_cpds.smi": {
-      "bytes": 8558,
-      "sha256": "845a760f8b2d3abac092c42a5246b363476c883374ea266377345f220cdbff5a",
+      "bytes": 8435,
+      "sha256": "0ddedc621c08bd8c9f24131b3c43f65f3ee5286516e2d4e6625b0456ba737500",
       "lf_sha256": "0ddedc621c08bd8c9f24131b3c43f65f3ee5286516e2d4e6625b0456ba737500"
     },
     "32_appHIV.smi": {
-      "bytes": 2706,
-      "sha256": "e86379295b9d831bd9467c05edd9045d2380f00f612e4ff64de645879b70f52c",
+      "bytes": 2674,
+      "sha256": "51a365228daea756678d5a2fcc6a89a61372f7ed1da3a9a943e1a8c91d5f89d5",
       "lf_sha256": "51a365228daea756678d5a2fcc6a89a61372f7ed1da3a9a943e1a8c91d5f89d5"
     },
     "4099_drugcentral.smi": {
-      "bytes": 302822,
-      "sha256": "b65414fd3b96db2fdd4458fd5193354dc4578b116f02611854b5cf24a5ddfb71",
+      "bytes": 298723,
+      "sha256": "b1cd3ba44e2a8fcb5adbda9e2f2458a9243001a706169239617c262cbcd2188b",
       "lf_sha256": "b1cd3ba44e2a8fcb5adbda9e2f2458a9243001a706169239617c262cbcd2188b"
     },
     "7530_chembl.smi": {
-      "bytes": 627569,
-      "sha256": "9ca637519a9dbfc1d692ab9126b027ca5d25dc5d75e78b453e16084594b5a917",
+      "bytes": 620039,
+      "sha256": "803641b8f009b3243319839d8e032c6b3d0f39d0803b91d75bc4c444f04e5d49",
       "lf_sha256": "803641b8f009b3243319839d8e032c6b3d0f39d0803b91d75bc4c444f04e5d49"
     },
     "CM_AIM.txt": {
-      "bytes": 923,
-      "sha256": "6cebe2fc20d9dc2904fc32e797a85760acbd24ccbe4617c938e4c34c2690f149",
+      "bytes": 800,
+      "sha256": "54ceb2fb2b2f30a2b1718ba278b0e010687237290a55950a2ece5d01b33851ff",
       "lf_sha256": "54ceb2fb2b2f30a2b1718ba278b0e010687237290a55950a2ece5d01b33851ff"
     },
     "checkpoint_source_compatibility.json": {
-      "bytes": 309784,
-      "sha256": "80fd64d0834e33abc8ed35d4a876d9a89f653754256bcc14db613ec67961567f",
-      "lf_sha256": "80fd64d0834e33abc8ed35d4a876d9a89f653754256bcc14db613ec67961567f"
+      "bytes": 330930,
+      "sha256": "edd5f7f8be3015797183aaca000700bd7809917e78521b198c0ffb3d03a7eca0",
+      "lf_sha256": "edd5f7f8be3015797183aaca000700bd7809917e78521b198c0ffb3d03a7eca0"
     },
     "requirements-lock-linux.txt": {
-      "bytes": 1380,
-      "sha256": "c9ec54a7338c9518abc7463e103e54524a9df9666db70c421b3ae374d18f10e0",
+      "bytes": 1302,
+      "sha256": "3446976233550827639e4b5234590dfee6728f43a6dc042a3edb107e0763776e",
       "lf_sha256": "3446976233550827639e4b5234590dfee6728f43a6dc042a3edb107e0763776e"
     },
     "requirements-lock-windows.txt": {
-      "bytes": 1380,
-      "sha256": "c9ec54a7338c9518abc7463e103e54524a9df9666db70c421b3ae374d18f10e0",
+      "bytes": 1302,
+      "sha256": "3446976233550827639e4b5234590dfee6728f43a6dc042a3edb107e0763776e",
       "lf_sha256": "3446976233550827639e4b5234590dfee6728f43a6dc042a3edb107e0763776e"
     },
     "step0a_download_surechembl.py": {
@@ -108,19 +108,19 @@
       "lf_sha256": "6091ba22f191e9a85f230215db75b082f225c2de3889740388a517952ed1887b"
     },
     "step0l_checkpoint_signature.py": {
-      "bytes": 5461,
-      "sha256": "c61e72371f3bf9ee467b2c91ca40485ed043fddeff06392fe8c552dbbe6329f9",
-      "lf_sha256": "c61e72371f3bf9ee467b2c91ca40485ed043fddeff06392fe8c552dbbe6329f9"
+      "bytes": 5845,
+      "sha256": "9e20381afc5594c9f96b2dba0f03a638b8084549b7a14297ac2e02f27a28fe35",
+      "lf_sha256": "9e20381afc5594c9f96b2dba0f03a638b8084549b7a14297ac2e02f27a28fe35"
     },
     "step0m_progress.py": {
-      "bytes": 842,
-      "sha256": "bb94a2e23b77cbe29b53601ff5629243f04b4691e90f901963d4d28a91c5eafd",
+      "bytes": 825,
+      "sha256": "585b70f923a63b0aab6593b55e741173954324057696db2d19402d4748150161",
       "lf_sha256": "585b70f923a63b0aab6593b55e741173954324057696db2d19402d4748150161"
     },
     "step0n_run_module.py": {
-      "bytes": 9418,
-      "sha256": "4dedfebfaaa82f568494827fb2cfe8651838cca63aac0f4e76b72cb80c430378",
-      "lf_sha256": "1f7520dcb54fb6940d8b3671a5285dcf2ccafc38866ee6b112e7a023a8378e65"
+      "bytes": 9319,
+      "sha256": "dd328a0f1fdeeb885c67945e2ef20e6c3368dce879580a00445aada31e564448",
+      "lf_sha256": "dd328a0f1fdeeb885c67945e2ef20e6c3368dce879580a00445aada31e564448"
     },
     "step1_standardization_descriptors_ro5.py": {
       "bytes": 32413,
@@ -183,8 +183,8 @@
       "lf_sha256": "cd9cfc18b99627cb47e43bbf824e4d04510cc79bdba4c1ef0bec85e2d6380521"
     },
     "step7_dcns_ranking_patent_case_study.py": {
-      "bytes": 35467,
-      "sha256": "5e209be9345ad8053ae4f80caefff503a4b8bbbb8e0c18214d29327c4e6fb1aa",
+      "bytes": 34891,
+      "sha256": "3710aeffcaae0988b0d0dd786debafcdea8b516e831f4c59cada9ade9a23b866",
       "lf_sha256": "3710aeffcaae0988b0d0dd786debafcdea8b516e831f4c59cada9ade9a23b866"
     }
   }

@@ -109,6 +109,12 @@ def source_profiles(root):
     expected = {name: record['current_sha256'] for name, record in records.items()}
     if not expected or current != expected:
         return []
+    # Receipt aliases may substitute historical input digests only when every
+    # current input has exactly the approved bytes. Scientific edits still fail.
+    for name, record in registry.get('receipt_inputs', {}).items():
+        path = root / name
+        if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != record['current_sha256']:
+            return []
     return registry.get('profiles', [])
 
 
