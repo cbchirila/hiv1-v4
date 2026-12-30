@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "profiles": {
+    "analysis": {
+      "python_series": "3.11",
+      "rdkit": "2026.9.2",
+      "default_environment": "env4",
+      "locks": {
+        "linux": "requirements-lock-linux.txt",
+        "windows": "requirements-lock-windows.txt"
+      },
+      "provenance": "Original Step 3 run_config and supplied analysis locks; Python patch release and other existing-run checks remain enforced by the original launcher/checkpoints."
+    },
+    "patent-v16": {
+      "python_series": "3.11",
+      "rdkit": "2026.9.1",
+      "default_environment": "env4_patent_v16",
+      "locks": {
+        "linux": "reproducibility/environments/requirements-lock-linux-patent-v16.txt",
+        "windows": "reproducibility/environments/requirements-lock-windows-patent-v16.txt"
+      },
+      "provenance": "RDKit 2026.09.1 is recorded in the original GPU patent-reference manifest. These derived locks retain analysis-package pins and change only RDKit; they are not a recovered complete original GPU lock. CUDA/PyCUDA version was not recorded and must be prepared separately."
+    }
+  },
+  "routing": {
+    "6.2": "selected patent profile, on CPU",
+    "6.2g": "same selected patent profile, with CUDA/PyCUDA",
+    "other_steps": "analysis"
+  },
+  "resume_policy": "Never install/upgrade an existing environment; never waive RDKit, source, input, path, interpreter, package, argument or output checks. Use original interpreter paths/environments for saved receipts."
+}

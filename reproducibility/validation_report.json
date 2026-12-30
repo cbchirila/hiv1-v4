@@ -98,5 +98,73 @@
     "local_folder_only": true,
     "published_to_GitHub": false,
     "backup_created": false
+  },
+  "rdkit_environment_configuration": {
+    "profiles": {
+      "analysis": "RDKit 2026.9.2",
+      "patent-v16": "RDKit 2026.9.1; native spelling 2026.09.1"
+    },
+    "same_selected_RDKit_for_CPU_and_GPU_patent_reference": true,
+    "derived_patent_locks_not_claimed_as_original_GPU_freeze": true,
+    "environment_tests": {
+      "tests": 25,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "scientific_analyses_executed": false,
+      "dependency_installations_executed": false
+    },
+    "packaging_regressions": {
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "analyses_executed": false
+    },
+    "receipt_compatibility_tests": {
+      "protected_files": 48,
+      "all_protected_text_uses_LF": true,
+      "LF_upload_simulation_passed": true,
+      "git_clone_with_autocrlf_true_passed": true,
+      "historical_profiles_enabled": 7,
+      "prior_receipt_signatures_recognized": 84,
+      "verified_skip_cases": [
+        "1",
+        "3",
+        "6.2 CPU",
+        "6.2g GPU",
+        "7 CPU",
+        "7 GPU"
+      ],
+      "saved_progress_and_receipts_unchanged": true,
+      "changed_scientific_input_source_environment_and_arguments_rejected": true,
+      "source_integrity_tests_passed": 9,
+      "scientific_Python_AST_unchanged": true,
+      "scientific_subprocesses_started": 0
+    },
+    "PyPI_CP311_availability": {
+      "2026.9.1": {
+        "version": "2026.9.1",
+        "python_311_windows_amd64": true,
+        "python_311_linux_x86_64": true
+      },
+      "2026.9.2": {
+        "version": "2026.9.2",
+        "python_311_windows_amd64": true,
+        "python_311_linux_x86_64": true
+      }
+    },
+    "saved_reference_metadata_read_without_recovery_or_truncation": true,
+    "existing_environments_never_reinstalled_or_upgraded_by_setup": true,
+    "original_interpreter_path_and_package_receipt_checks_retained": true,
+    "root_analysis_locks_changed": false,
+    "scientific_step_implementations_changed": false,
+    "input_molecules_changed": false,
+    "snapshot_changed": false,
+    "scientific_calculations_executed": false,
+    "dependency_installations_executed": false,
+    "native_CUDA_execution_tested": false,
+    "native_Linux_installation_tested": false,
+    "backup_created": false,
+    "GitHub_publication_performed": false
   }
 }

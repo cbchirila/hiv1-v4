@@ -16,3 +16,6 @@ Thumbs.db
 
 # Local Subversion administration is not publication material.
 .svn/
+
+/env4_patent_v16/
+/env4_analysis_v16/

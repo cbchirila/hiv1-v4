@@ -3,14 +3,14 @@
   "description": "Exact approved source/input bytes; no scientific method or saved result changed. LF hashes diagnose conversion and do not authorize reuse of altered sources.",
   "files": {
     ".gitattributes": {
-      "bytes": 512,
-      "sha256": "28f06cbd9e06d081aa0737a84613d28979b6955582bfef6242f2f9195fe525f1",
-      "lf_sha256": "28f06cbd9e06d081aa0737a84613d28979b6955582bfef6242f2f9195fe525f1"
+      "bytes": 680,
+      "sha256": "3c3c2e6d5e30d4cd96c8ecdebe92110a517b88b7b83aecebd1b5056a56191741",
+      "lf_sha256": "3c3c2e6d5e30d4cd96c8ecdebe92110a517b88b7b83aecebd1b5056a56191741"
     },
     ".gitignore": {
-      "bytes": 357,
-      "sha256": "35743dc311611200b1da0f1f062c3cbc070be366ff5720a6e849dc25e5a22338",
-      "lf_sha256": "35743dc311611200b1da0f1f062c3cbc070be366ff5720a6e849dc25e5a22338"
+      "bytes": 396,
+      "sha256": "a718f30e272313d49af77b8a23f2a6551a7125b37eebfe1b27c392df1b1c7b2c",
+      "lf_sha256": "a718f30e272313d49af77b8a23f2a6551a7125b37eebfe1b27c392df1b1c7b2c"
     },
     "123_cpds.smi": {
       "bytes": 8435,
@@ -38,9 +38,44 @@
       "lf_sha256": "54ceb2fb2b2f30a2b1718ba278b0e010687237290a55950a2ece5d01b33851ff"
     },
     "checkpoint_source_compatibility.json": {
-      "bytes": 330930,
-      "sha256": "edd5f7f8be3015797183aaca000700bd7809917e78521b198c0ffb3d03a7eca0",
-      "lf_sha256": "edd5f7f8be3015797183aaca000700bd7809917e78521b198c0ffb3d03a7eca0"
+      "bytes": 338241,
+      "sha256": "0ae5b03c4ba765cb139c2bbae725f0e9a65acf35cb2882c6a5157b1cb77720e3",
+      "lf_sha256": "0ae5b03c4ba765cb139c2bbae725f0e9a65acf35cb2882c6a5157b1cb77720e3"
+    },
+    "reproducibility/environment_profiles_v16.json": {
+      "bytes": 1477,
+      "sha256": "a9fa7945f975c0c0ae29a8adbe74f42b41960b757d929bb7f1f4234c7ed908ce",
+      "lf_sha256": "a9fa7945f975c0c0ae29a8adbe74f42b41960b757d929bb7f1f4234c7ed908ce"
+    },
+    "reproducibility/environment_v16.py": {
+      "bytes": 12883,
+      "sha256": "b5056867b8f1efae532f693ffaa3f80699d9a93224b0db9093de3e33de7e66dd",
+      "lf_sha256": "b5056867b8f1efae532f693ffaa3f80699d9a93224b0db9093de3e33de7e66dd"
+    },
+    "reproducibility/environments/requirements-lock-linux-patent-v16.txt": {
+      "bytes": 1302,
+      "sha256": "98866a10f2ee2458be2dd4c6597bc3cd13c1d1cfaee1fe59e659f453b79881dc",
+      "lf_sha256": "98866a10f2ee2458be2dd4c6597bc3cd13c1d1cfaee1fe59e659f453b79881dc"
+    },
+    "reproducibility/environments/requirements-lock-windows-patent-v16.txt": {
+      "bytes": 1302,
+      "sha256": "98866a10f2ee2458be2dd4c6597bc3cd13c1d1cfaee1fe59e659f453b79881dc",
+      "lf_sha256": "98866a10f2ee2458be2dd4c6597bc3cd13c1d1cfaee1fe59e659f453b79881dc"
+    },
+    "reproducibility/launch_v16.py": {
+      "bytes": 1740,
+      "sha256": "ef83560e888b2e9d4529419fc7768dd3aa5ff966d038130a27491b6738f9b575",
+      "lf_sha256": "ef83560e888b2e9d4529419fc7768dd3aa5ff966d038130a27491b6738f9b575"
+    },
+    "reproducibility/run_v16.py": {
+      "bytes": 9853,
+      "sha256": "853f9ea68bd2ffe508e00853d0daa9adb5c1a223012301220c1d6197fcab5edb",
+      "lf_sha256": "853f9ea68bd2ffe508e00853d0daa9adb5c1a223012301220c1d6197fcab5edb"
+    },
+    "reproducibility/verify_source_integrity.py": {
+      "bytes": 3202,
+      "sha256": "0be1392ed27aea4dca8df01d5fe7e5c5f1800bea71bfc3297aeac742a9d9a436",
+      "lf_sha256": "0be1392ed27aea4dca8df01d5fe7e5c5f1800bea71bfc3297aeac742a9d9a436"
     },
     "requirements-lock-linux.txt": {
       "bytes": 1302,
@@ -52,15 +87,35 @@
       "sha256": "3446976233550827639e4b5234590dfee6728f43a6dc042a3edb107e0763776e",
       "lf_sha256": "3446976233550827639e4b5234590dfee6728f43a6dc042a3edb107e0763776e"
     },
+    "setup_env4.bat": {
+      "bytes": 453,
+      "sha256": "f0f3e1bbb0273f613c58065c30f9a162bc6c5163b6a7056186d9477ff1a60277",
+      "lf_sha256": "f0f3e1bbb0273f613c58065c30f9a162bc6c5163b6a7056186d9477ff1a60277"
+    },
+    "setup_env4.sh": {
+      "bytes": 482,
+      "sha256": "7cd6d7ea52d410d791cc20d478bb2ced316ea90b8ca897a4fb1a14c1074fe71e",
+      "lf_sha256": "7cd6d7ea52d410d791cc20d478bb2ced316ea90b8ca897a4fb1a14c1074fe71e"
+    },
+    "start.bat": {
+      "bytes": 431,
+      "sha256": "26892181d857286af606c16846d4afa291540ebd0b2430addb31e6498a0f863c",
+      "lf_sha256": "26892181d857286af606c16846d4afa291540ebd0b2430addb31e6498a0f863c"
+    },
+    "start.sh": {
+      "bytes": 471,
+      "sha256": "4283bbd848acb44b3e07e36ff22d343321dd2662df96000fc6c4c0ead9ddfbe1",
+      "lf_sha256": "4283bbd848acb44b3e07e36ff22d343321dd2662df96000fc6c4c0ead9ddfbe1"
+    },
     "step0a_download_surechembl.py": {
       "bytes": 6982,
       "sha256": "f3c8808757022868d187df3e0cf3e176703c916b05243d797ddc9a0a44d61b6b",
       "lf_sha256": "f3c8808757022868d187df3e0cf3e176703c916b05243d797ddc9a0a44d61b6b"
     },
     "step0b_verify_env4.py": {
-      "bytes": 691,
-      "sha256": "b70de23cfe0c87b466e00eade261156ae56f233c859e747a19ef850017a15f21",
-      "lf_sha256": "b70de23cfe0c87b466e00eade261156ae56f233c859e747a19ef850017a15f21"
+      "bytes": 319,
+      "sha256": "aba7bff7b6b6e2ba0e51778b2611d455c01c7aa5ad241dd486ac5806d35ee987",
+      "lf_sha256": "aba7bff7b6b6e2ba0e51778b2611d455c01c7aa5ad241dd486ac5806d35ee987"
     },
     "step0c_pipeline_config.py": {
       "bytes": 1318,

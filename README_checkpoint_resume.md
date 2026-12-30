@@ -1,11 +1,11 @@
 # Starting and resuming the pipeline
 
-Use [README.md](README.md) for the frozen-data manuscript v16 workflow. The general-purpose `start.bat` and `start.sh` launchers can use the live ChEMBL API in Step 5.4; use `reproducibility/run_v16.py` to select the supplied ICHT cohort explicitly.
+Use [README.md](README.md) for the frozen-data manuscript v16 workflow. `start.bat` and `start.sh` now call the same `reproducibility/run_v16.py` driver, use the frozen ICHT cohort and route the analysis and patent steps to their selected RDKit environments.
 
 | Windows command | Behavior |
 | --- | --- |
 | `start.bat --dry-run` | Print the complete CPU plan; no execution, downloads or environment checks |
-| `start.bat` | Full general-purpose CPU workflow through Step 7 |
+| `start.bat` | Frozen v16 CPU workflow through Step 7 |
 | `start.bat 1 gpu` | Start at Step 1; select GPU Step 6.2g, then Step 7 |
 | `start.bat 6.2g --dry-run` | Print the GPU patent/Step 7 plan only |
 | `start.bat 6.2g` | Start/resume 6.2g, then run Step 7 using GPU outputs |
@@ -31,3 +31,11 @@ Run `python reproducibility/verify_source_integrity.py` before using a transferr
 The unused `drugcentral.smi` has been removed; only `4099_drugcentral.smi` is used for DrugCentral calculations. The launcher retains the removed file's former digest as a receipt-only marker and records its previous source revision in the compatibility registry. This preserves existing verified completion receipts without recreating the file, changing dataset selection, or rewriting saved progress. All other source, input, environment and output checks remain active.
 
 The portable v16 bundle uses LF for all integrity-protected text. The registry retains the pre-normalization source and input digests for existing receipts. Those historical input digests are used only after exact verification of all current root scripts and registered inputs; changed structures, dependency locks, settings, environments or outputs are not accepted as a formatting migration. Saved receipts and checkpoint files are never rewritten by this migration.
+
+## RDKit environments and saved progress
+
+The default `analysis` profile uses RDKit 2026.9.2 in `env4`; `patent-v16` uses 2026.9.1 in `env4_patent_v16`, matching native version 2026.09.1 in the original GPU reference. Both CPU Step 6.2 and GPU Step 6.2g use the selected patent profile. Step 7 uses the analysis interpreter and reads the selected backend output.
+
+Setup verifies an existing environment without installing/upgrading packages. Keep original interpreter paths when resuming and pass `--analysis-python` / `--patent-python` explicitly as needed. For a CPU reference recorded with RDKit 2026.09.2, use `--patent-profile analysis` together with its original interpreter. Never relabel a `.1` cache as `.2` or edit saved signatures. The added preflight does not certify reuse after a machine/path/package change; the original strict receipt/cache checks remain active.
+
+Use `python reproducibility/run_v16.py --backend gpu --from-step 6.2g --through-step 6.2g --patent-python /original/env4/bin/python --check-environments` to check a GPU resume without executing calculations. See README.md for CPU, Windows and fresh-install examples. The read-only metadata reader does not truncate uncommitted tails, repair caches or rewrite checkpoint files.

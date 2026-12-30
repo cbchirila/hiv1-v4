@@ -101,9 +101,10 @@ def prepare_snapshot(root):
     return extracted
 
 
-def plan(root, backend='cpu', first='0.0', through='7', python=None):
+def plan(root, backend='cpu', first='0.0', through='7', python=None, patent_python=None):
     root = Path(root).resolve()
     python = python or sys.executable
+    patent_python = patent_python or str(root / "env4_patent_v16" / ("Scripts/python.exe" if os.name == "nt" else "bin/python"))
     if first == '6.2g' or through == '6.2g':
         backend = 'gpu'
     patent = '6.2g' if backend == 'gpu' else '6.2'
@@ -136,10 +137,11 @@ def plan(root, backend='cpu', first='0.0', through='7', python=None):
         path = root / script
         if not path.is_file():
             raise FileNotFoundError(path)
+        selected_python = patent_python if step in {'6.2', '6.2g'} else python
         if step == '0.0':
-            command = [python, '-u', str(path)]
+            command = [selected_python, '-u', str(path)]
         else:
-            command = [python, '-u', str(root / 'step0n_run_module.py'),
+            command = [selected_python, '-u', str(root / 'step0n_run_module.py'),
                        '--log', str(root / 'logs' / f'step{step}.log'),
                        '--resume-existing', str(path)]
         if step == '5.4':
@@ -160,10 +162,14 @@ def verify_source_checkout(root):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--backend', choices=['cpu', 'gpu'], default='cpu')
+    parser.add_argument('--analysis-python', default=os.environ.get('V16_ANALYSIS_PYTHON', sys.executable))
+    parser.add_argument('--patent-python', default=os.environ.get('V16_PATENT_PYTHON'))
+    parser.add_argument('--patent-profile', choices=['analysis', 'patent-v16'], default='patent-v16')
     choices = ['0.0', '1', '2', '3', '4', '5.0', '5.1', '5.2', '5.3', '5.4', '6.1', '6.2', '6.2g', '7']
     parser.add_argument('--from-step', choices=choices, default='0.0')
     parser.add_argument('--through-step', choices=choices, default='7')
     mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--check-environments', action='store_true', help='Read-only environment and saved-reference checks; no extraction or analyses')
     mode.add_argument('--dry-run', action='store_true', help='Print commands without extraction or execution')
     mode.add_argument('--verify-only', action='store_true', help='Verify every archived member without extraction')
     mode.add_argument('--prepare-only', action='store_true', help='Verify and extract reference data; no analyses')
@@ -177,13 +183,21 @@ def main(argv=None):
     if args.prepare_only:
         print('Prepared frozen reference data:', prepare_snapshot(ROOT))
         return 0
-    commands = plan(ROOT, args.backend, args.from_step, args.through_step)
+    commands = plan(ROOT, args.backend, args.from_step, args.through_step, args.analysis_python, args.patent_python)
     if args.dry_run:
         for step, command in commands:
             print(f'[PLAN] Step {step}: {shlex.join(command)}')
         print('No files extracted and no commands executed.')
         return 0
     verify_source_checkout(ROOT)
+    import runpy
+    environments = runpy.run_path(str(Path(__file__).with_name('environment_v16.py')))
+    checks = environments['check_plan'](ROOT, commands, args.patent_profile)
+    for check in checks:
+        print(f"[ENV] Step {check['step']}: {check['profile']}, RDKit {check['rdkit']}, {check['python']}")
+    if args.check_environments:
+        print('Environment checks passed. No files extracted and no analyses executed.')
+        return 0
     prepare_snapshot(ROOT)
     for step, command in commands:
         print(f'[RUN] Step {step}', flush=True)

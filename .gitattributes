@@ -14,3 +14,8 @@ snapshots/*.zip binary
 .gitattributes text eol=lf
 .gitignore text eol=lf
 reproducibility/source_integrity_v16.json -text
+
+# Version checks protect the literal LF bytes of launch/setup scripts too.
+/start.bat -text
+/setup_env4.bat -text
+/reproducibility/environment_profiles_v16.json -text

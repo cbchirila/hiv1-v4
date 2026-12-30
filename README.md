@@ -45,7 +45,7 @@ python reproducibility/verify_source_integrity.py
 
 This read-only check verifies the 27 root scripts against the existing checkpoint registry, the original inputs, dependency locks and publication controls. A full `run_v16.py` invocation and its `--verify-only` mode perform this check automatically. A mismatch stops before extraction or analysis; results, logs, receipts and checkpoints are preserved. `--prepare-only` remains a snapshot-extraction operation, and `--dry-run` prints commands without launching analyses.
 
-Keep **`.gitattributes` and `.gitignore`** with the files. All 37 checksum-protected text files in this release use LF line endings, so ordinary LF normalization during upload leaves their approved bytes unchanged. Upload the complete current bundle, including the updated compatibility registry and integrity manifest, rather than mixing revisions. Existing CRLF-based completion receipts remain supported through verified historical source/input digests; aliases are disabled when current scientific sources or inputs differ from their approved bytes. Do not edit saved checkpoint signatures or regenerate the integrity manifest to hide a mismatch. Place additional utilities under `reproducibility/`.
+Keep **`.gitattributes` and `.gitignore`** with the files. All 48 checksum-protected text files in this release use LF line endings, so ordinary LF normalization during upload leaves their approved bytes unchanged. Upload the complete current bundle, including the updated compatibility registry and integrity manifest, rather than mixing revisions. Existing CRLF-based completion receipts remain supported through verified historical source/input digests; aliases are disabled when current scientific sources or inputs differ from their approved bytes. Do not edit saved checkpoint signatures or regenerate the integrity manifest to hide a mismatch. Place additional utilities under `reproducibility/`.
 
 After copying the complete approved bundle into the intended Git working copy, review and stage it with:
 
@@ -58,29 +58,75 @@ git diff --cached --stat
 
 Review staged changes before committing and pushing. SVN commits and GitHub publication are separate actions. After publication, check a fresh Git clone with `verify_source_integrity.py` and `run_v16.py --verify-only` before using existing progress. A format mismatch never authorizes recalculation or deletion of saved results.
 
-## 2. Install the analysis environment
+## 2. Prepare the recorded RDKit environments
 
-Python **3.11** is required. Install Python and its virtual-environment support before using the setup script. Use the supplied lock for the operating system; do not copy a Windows `env4` to Linux.
+The recorded analysis and patent-reference environments are distinct. CPU/GPU is a compute-backend choice, not a reason to use different RDKit versions for the same reference.
+
+| Profile | RDKit | Default folder | Use |
+| --- | --- | --- | --- |
+| `analysis` | `2026.9.2` | `env4` | Steps 0a–6.1 and Step 7; based on the analysis locks and recorded Step 3 environment |
+| `patent-v16` | `2026.9.1` | `env4_patent_v16` | Step 6.2 CPU or Step 6.2g GPU, matching the native `2026.09.1` recorded for the original patent reference |
+
+Leading-zero month formatting (`2026.09.1` versus `2026.9.1`) identifies the same version. Patch releases `.1` and `.2` remain incompatible for reuse of an RDKit-dependent reference. The original PyCUDA version was not recorded; it is not fabricated here. Prepare compatible NVIDIA drivers, CUDA and PyCUDA separately inside the selected patent environment when using GPU. No CUDA context is created by the environment check, and there is no automatic CPU fallback.
+
+Python **3.11** is required for analysis environments. Create the profiles using the immutable locks:
 
 Linux:
 
 ```bash
-bash setup_env4.sh
+bash setup_env4.sh --profile analysis
+bash setup_env4.sh --profile patent-v16
 source env4/bin/activate
 ```
 
 Windows Command Prompt:
 
 ```bat
-setup_env4.bat
+setup_env4.bat --profile analysis
+setup_env4.bat --profile patent-v16
 env4\Scripts\activate.bat
 ```
 
-The setup scripts install Python dependencies through pip and check imports. Internet access is needed unless an appropriate offline package collection is supplied. Use the normal setup mode with the existing lock files; `--update-lock` is not part of the manuscript reproduction procedure.
+The default analysis locks remain unchanged. Patent locks under `reproducibility/environments/` retain those dependency pins and change only RDKit to `2026.9.1`; they are derived installation profiles, **not recovered complete locks of the original GPU environment**. The preserved snapshot records remain the provenance authority. Native-library builds, historical package differences and the original seven unresolved patent rows must still be considered when comparing a new full run.
 
-For GPU Step 6.2g, prepare compatible NVIDIA drivers, CUDA and PyCUDA separately. PyCUDA is not installed by the supplied locks. The original PyCUDA version was not recorded in the available lock files and is not invented here. Use the CPU route when an appropriate GPU environment is unavailable; there is no automatic CPU fallback after a GPU failure.
+**An existing environment is verified, never upgraded, reinstalled or deleted by setup.** A missing dependency or mismatched RDKit stops setup with the existing directory preserved. `--update-lock` is not supported by this v16 setup. To keep an existing `env4` used by old checkpoints, create analysis elsewhere and select its interpreter explicitly:
 
-Recorded environments are retained in the snapshot. In particular, Step 3 records Python 3.11.18 and RDKit 2026.9.2, whereas the saved GPU patent manifest records RDKit 2026.09.1. These records are preserved rather than silently reconciled. The locks do not establish bit-for-bit equivalence across different native libraries, hardware or historical environments.
+```bash
+python3.11 reproducibility/environment_v16.py setup --profile analysis --env env4_analysis_v16
+python3.11 reproducibility/environment_v16.py setup --profile patent-v16 --env /path/to/original/environment --check-only
+```
+
+On Windows, pass the same options through `setup_env4.bat`. `--plan` reports setup actions without creating directories or installing packages. New environments are installed from the selected lock and checked strictly; existing environments are checked for Python/RDKit and required imports without replacing packages. The original launcher still checks the full installed-package fingerprint when considering saved completion receipts.
+
+The manuscript driver chooses the analysis interpreter from the active Python, or `--analysis-python`. The patent interpreter defaults to `env4_patent_v16`, or `--patent-python`. The start scripts default to `env4` and `env4_patent_v16`. `V16_ANALYSIS_PYTHON` and `V16_PATENT_PYTHON` can supply these paths; `V16_BOOTSTRAP_PYTHON` selects only the standard-library Python used to launch a start/setup script.
+
+Read-only checks before any scientific execution:
+
+```bash
+python reproducibility/run_v16.py --backend cpu --check-environments
+python reproducibility/run_v16.py --backend gpu --check-environments
+python step0b_verify_env4.py --profile analysis
+```
+
+`--check-environments` probes only the environments required by the selected steps, reads saved Step 3/reference version metadata, and exits without extraction, downloads, installations or analyses. For Step 7 alone, even with `--backend gpu`, CUDA and the patent interpreter are not required because Step 7 reads completed patent results.
+
+### Resume an existing CPU or GPU checkpoint
+
+Preserve the **original interpreter path and installed environment**, full result trees, logs and receipts. Checkpoint version matching does not waive host, path, Python patch release, package, input, argument or output checks. Do not upgrade RDKit in place or edit checkpoint version fields to bypass a mismatch.
+
+For an original GPU reference recorded with RDKit `2026.09.1`:
+
+```bash
+python reproducibility/run_v16.py --backend gpu --from-step 6.2g --through-step 6.2g --patent-profile patent-v16 --patent-python /original/env4/bin/python --check-environments
+```
+
+If an existing CPU reference is explicitly recorded with RDKit `2026.09.2`, select the matching interpreter/profile rather than changing the cache:
+
+```bash
+python reproducibility/run_v16.py --backend cpu --from-step 6.2 --through-step 6.2 --patent-profile analysis --patent-python /original/env4/bin/python --check-environments
+```
+
+Use the corresponding `...\Scripts\python.exe` path on Windows. The `.2` CPU example resumes that existing reference; it does not assert that its membership equals the original `.1` patent snapshot. Remove `--check-environments` only when intentionally starting/resuming calculations. Reference metadata are read from committed CSV.GZ blocks without recovery, truncation or modification. An unreadable or mismatched existing reference stops before any selected scientific step. Full-library and reference-membership checks in the scientific scripts remain unchanged.
 
 ## 3. Verify and prepare the frozen snapshot
 
@@ -148,7 +194,7 @@ python reproducibility/run_v16.py --backend gpu --from-step 7
 
 These commands execute calculations unless `--dry-run`, `--verify-only` or `--prepare-only` is present. A full reference-library scan is a substantial computation. No measured hardware minimum or runtime estimate is asserted by this bundle; plan storage and compute resources for the bulk library and generated caches.
 
-`start.bat` and `start.sh` remain general-purpose launchers. Their default Step 5.4 route can use the live API when no curated result exists. **Use `run_v16.py` for the frozen v16 workflow**, and retain a consistent invocation route when resuming an existing run. Different command-line arguments can legitimately prevent a completion receipt from being reused.
+`start.bat` and `start.sh` now delegate to the same frozen v16 driver, preserving the `[starting step] [cpu|gpu] [--dry-run]` interface and selecting the recorded environment profiles. They do not silently recollect the external cohort from the live ChEMBL API. The standalone Step 5.4 script retains its explicit API functionality. Keep a consistent invocation route and interpreter paths when resuming: changed command-line arguments or environments can legitimately prevent receipt reuse.
 
 ## 5. What is downloaded and what is generated
 
